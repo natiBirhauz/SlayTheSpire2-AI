@@ -1217,19 +1217,33 @@
                 choicesEl.innerHTML = `<span style="color: var(--text-dim);">אין החלטות מתועדות</span>`;
             }
 
-            // Actions Log
+            // Actions Log (also lazy-loads full trace from /data/run_traces/run_<id>.json)
             const actionsEl = document.getElementById('modalActionsLog');
             actionsEl.innerHTML = '';
-            const actions = run.actions || [];
-            if (actions.length > 0) {
-                actions.forEach(act => {
-                    const div = document.createElement('div');
-                    div.className = 'log-entry';
-                    div.textContent = `[F${act.floor}] ${act.details || act.action}`;
-                    actionsEl.appendChild(div);
-                });
+            const renderActions = (list) => {
+                actionsEl.innerHTML = '';
+                if (list && list.length > 0) {
+                    list.forEach(act => {
+                        const div = document.createElement('div');
+                        div.className = 'log-entry';
+                        div.textContent = `[F${act.floor ?? '?'}] ${act.details || act.action || JSON.stringify(act)}`;
+                        actionsEl.appendChild(div);
+                    });
+                } else {
+                    actionsEl.innerHTML = `<span style="color: var(--text-dim);">אין פעולות קרב מתועדות</span>`;
+                }
+            };
+            const inlineActions = run.actions || [];
+            if (inlineActions.length > 0) {
+                renderActions(inlineActions);
+            } else if (run.id) {
+                actionsEl.innerHTML = `<span style="color: var(--text-dim);">טוען פעולות קרב...</span>`;
+                fetch(`/data/run_traces/run_${encodeURIComponent(run.id)}.json`)
+                    .then(r => (r.ok ? r.json() : null))
+                    .then(trace => renderActions(trace?.actions || []))
+                    .catch(() => renderActions([]));
             } else {
-                actionsEl.innerHTML = `<span style="color: var(--text-dim);">אין פעולות קרב מתועדות</span>`;
+                renderActions([]);
             }
 
             document.getElementById('runModal').style.display = 'flex';
