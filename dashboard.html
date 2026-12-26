@@ -1344,18 +1344,22 @@
                         const deltaStr = delta > 0 ? `+${delta.toFixed(1)}` : `${delta.toFixed(1)}`;
                         const combatsCount = r.combats_won !== undefined ? r.combats_won : 0;
 
+                        const charName = r.character
+                            ? String(r.character).charAt(0).toUpperCase() + String(r.character).slice(1).toLowerCase()
+                            : 'Ironclad';
+
                         tr.innerHTML = `
                             <td>${r.id}</td>
-                            <td>${timeStr}</td>
+                            <td dir="ltr">${timeStr}</td>
                             <td>Agent ${r.agent_id}</td>
                             <td>${ascBadge}</td>
-                            <td>${r.character}</td>
+                            <td>${charName}</td>
                             <td>Floor ${r.floor}</td>
                             <td style="font-weight: 700; color: #38bdf8;">${combatsCount} ⚔️</td>
                             <td>${badge}</td>
-                            <td style="font-weight: 700; color: var(--accent-cyan); font-family: 'JetBrains Mono', monospace;">${eloVal}</td>
-                            <td class="${deltaClass}">${deltaStr}</td>
-                            <td>${r.total_reward.toFixed(1)}</td>
+                            <td dir="ltr" style="font-weight: 700; color: var(--accent-cyan); font-family: 'JetBrains Mono', monospace;">${eloVal}</td>
+                            <td dir="ltr" class="${deltaClass}">${deltaStr}</td>
+                            <td dir="ltr">${r.total_reward.toFixed(1)}</td>
                             <td><button class="view-btn" onclick="event.stopPropagation(); openRunModal(${r.id})">🔎 פירוט</button></td>
                         `;
                         tbody.appendChild(tr);

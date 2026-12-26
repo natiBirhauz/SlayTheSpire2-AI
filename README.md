@@ -34,6 +34,41 @@ flowchart LR
 
 ---
 
+## Live Telemetry Dashboard
+
+![Slay the Spire 2 AI Live Telemetry Dashboard](docs/dashboard-preview.png)
+
+> The dashboard tracks real-time Spire-ELO (`L0`–`L5`), parallel game instances (`HP`, `Energy`, `Block`, enemy intent, agent reasoning), Chart.js learning curves, and full per-run combat traces. It can also be deployed statically to Vercel (`vercel.json` routes `/` → `/dashboard.html`).
+
+---
+
+## Neural Network & Maskable PPO Architecture
+
+The agent uses a **Maskable Actor-Critic (`MaskableActorCritic`)** network in PyTorch (`sts2_model.py`, **201,328 trainable parameters**) trained with Clipped Proximal Policy Optimization (PPO) and Generalized Advantage Estimation (GAE):
+
+| Component | Layer Specification | Dimensions | Activation / Norm |
+| :--- | :--- | :--- | :--- |
+| **Input State** | Encoded game observation (HP, Block, Energy, Hand, Enemies, Relics, Floor) | `211` | Normalized floats |
+| **Shared Encoder (Hidden Layer 1)** | `Linear(211, 256)` + `LayerNorm(256)` | `211 → 256` | `ReLU` |
+| **Shared Encoder (Hidden Layer 2)** | `Linear(256, 256)` + `LayerNorm(256)` | `256 → 256` | `ReLU` |
+| **Actor (Policy) Head** | `Linear(256, 128)` → `ReLU` → `Linear(128, 111)` | `256 → 128 → 111` | `-1e9` Legal Mask + `Categorical` |
+| **Critic (Value) Head** | `Linear(256, 128)` → `ReLU` → `Linear(128, 1)` | `256 → 128 → 1` | Linear scalar `V(s)` |
+
+### PPO Hyperparameters & Scaling Presets
+
+| Hyperparameter | Default Value | Description |
+| :--- | :--- | :--- |
+| **Optimizer** | `Adam (lr=3e-4, eps=1e-5)` | Gradient norm clipped at `0.5` |
+| **Rollout Steps (`T`)** | `128` (`160` on `max`) | Steps collected per environment per update |
+| **Mini-Batch Size** | `64` (`128` on `max`) | Shuffled mini-batch size per SGD step |
+| **PPO Update Epochs** | `4` | Optimization passes over each rollout buffer |
+| **Discount (`γ`) / GAE (`λ`)** | `0.99` / `0.95` | Exact terminal episode masking (`1 - done[t]`) |
+| **Clip Coef (`ε`)** | `0.20` | Applied to both Policy & Value losses |
+| **Entropy / Value Coef** | `0.01` / `0.50` | Encourages exploration & stabilizes critic |
+| **Parallel Presets** | `low` (4) · `medium` (8) · `high` (11) · `max` (14) | Concurrent headless Godot game instances |
+
+---
+
 ## Engineering Highlights
 
 - **Custom C# .NET 9 Game Mod (`RLAgentMod`):** Hooks directly into internal Godot/.NET game managers (`CombatManager`, `RunManager`, `CardCmd`, `PlayerCmd`) to extract structured combat/map state and execute actions over loopback TCP.
