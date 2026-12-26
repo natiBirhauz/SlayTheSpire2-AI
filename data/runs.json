@@ -1,0 +1,5470 @@
+[
+  {
+    "id": 71,
+    "timestamp": "2026-12-26T13:43:56.511019",
+    "agent_id": 3,
+    "character": "Ironclad",
+    "floor": 2,
+    "act": 1,
+    "hp_lost": 83,
+    "combats_won": 1,
+    "victory": 0,
+    "relics": [
+      "BurningBlood"
+    ],
+    "total_reward": -4.190000057220459,
+    "ascension": 0,
+    "path": [],
+    "choices": [],
+    "cards": [],
+    "hp_history": [
+      0
+    ],
+    "elo": 873.0,
+    "elo_change": -1.5,
+    "tier_badge": "L0: Baseline Policy"
+  },
+  {
+    "id": 70,
+    "timestamp": "2026-12-26T13:43:56.483811",
+    "agent_id": 0,
+    "character": "Ironclad",
+    "floor": 4,
+    "act": 1,
+    "hp_lost": 88,
+    "combats_won": 3,
+    "victory": 0,
+    "relics": [
+      "BurningBlood"
+    ],
+    "total_reward": 5.3600006103515625,
+    "ascension": 0,
+    "path": [],
+    "choices": [],
+    "cards": [],
+    "hp_history": [
+      0
+    ],
+    "elo": 874.5,
+    "elo_change": 4.9,
+    "tier_badge": "L0: Baseline Policy"
+  },
+  {
+    "id": 69,
+    "timestamp": "2026-12-26T13:43:56.326073",
+    "agent_id": 2,
+    "character": "Ironclad",
+    "floor": 3,
+    "act": 1,
+    "hp_lost": 83,
+    "combats_won": 2,
+    "victory": 0,
+    "relics": [
+      "BurningBlood"
+    ],
+    "total_reward": -0.4399995803833008,
+    "ascension": 0,
+    "path": [],
+    "choices": [],
+    "cards": [],
+    "hp_history": [
+      0
+    ],
+    "elo": 869.6,
+    "elo_change": 2.5,
+    "tier_badge": "L0: Baseline Policy"
+  },
+  {
+    "id": 68,
+    "timestamp": "2026-12-26T13:43:56.299349",
+    "agent_id": 1,
+    "character": "Ironclad",
+    "floor": 3,
+    "act": 1,
+    "hp_lost": 80,
+    "combats_won": 2,
+    "victory": 0,
+    "relics": [
+      "BurningBlood"
+    ],
+    "total_reward": -0.40000057220458984,
+    "ascension": 0,
+    "path": [],
+    "choices": [],
+    "cards": [],
+    "hp_history": [
+      0
+    ],
+    "elo": 867.1,
+    "elo_change": 3.1,
+    "tier_badge": "L0: Baseline Policy"
+  },
+  {
+    "id": 67,
+    "timestamp": "2026-12-26T13:43:56.272870",
+    "agent_id": 3,
+    "character": "Ironclad",
+    "floor": 2,
+    "act": 1,
+    "hp_lost": 81,
+    "combats_won": 1,
+    "victory": 0,
+    "relics": [
+      "BurningBlood"
+    ],
+    "total_reward": -4.679999828338623,
+    "ascension": 0,
+    "path": [],
+    "choices": [],
+    "cards": [],
+    "hp_history": [
+      0
+    ],
+    "elo": 864.0,
+    "elo_change": -0.3,
+    "tier_badge": "L0: Baseline Policy"
+  },
+  {
+    "id": 66,
+    "timestamp": "2026-09-28T01:41:43.445931",
+    "agent_id": 3,
+    "character": "IRONCLAD",
+    "floor": 4,
+    "act": 1,
+    "hp_lost": 97,
+    "combats_won": 3,
+    "victory": 0,
+    "relics": [
+      "BURNING_BLOOD"
+    ],
+    "total_reward": -26.799999237060547,
+    "ascension": 0,
+    "path": [
+      {
+        "floor": 1,
+        "room": "combat",
+        "hp": 80
+      },
+      {
+        "floor": 1,
+        "room": "card_reward",
+        "hp": 56
+      },
+      {
+        "floor": 2,
+        "room": "combat",
+        "hp": 56
+      },
+      {
+        "floor": 2,
+        "room": "card_reward",
+        "hp": 50
+      },
+      {
+        "floor": 3,
+        "room": "combat",
+        "hp": 50
+      },
+      {
+        "floor": 3,
+        "room": "card_reward",
+        "hp": 32
+      },
+      {
+        "floor": 4,
+        "room": "combat",
+        "hp": 32
+      }
+    ],
+    "choices": [
+      {
+        "floor": 1,
+        "type": "card_reward",
+        "options": [
+          "BREAKTHROUGH",
+          "VICIOUS",
+          "SETUP_STRIKE",
+          "SKIP"
+        ],
+        "chosen": "VICIOUS",
+        "details": "Drafted: VICIOUS",
+        "thought": "בניית חפיסה: הוצעו [BREAKTHROUGH, VICIOUS, SETUP_STRIKE, SKIP]. בחרתי ב-'VICIOUS' לחיזוק הסינרגיה של החפיסה."
+      },
+      {
+        "floor": 2,
+        "type": "card_reward",
+        "options": [
+          "FEEL_NO_PAIN",
+          "SETUP_STRIKE",
+          "DEMON_FORM",
+          "SKIP"
+        ],
+        "chosen": "DEMON_FORM",
+        "details": "Drafted: DEMON_FORM",
+        "thought": "בניית חפיסה: הוצעו [FEEL_NO_PAIN, SETUP_STRIKE, DEMON_FORM, SKIP]. בחרתי ב-'DEMON_FORM' לחיזוק הסינרגיה של החפיסה."
+      },
+      {
+        "floor": 3,
+        "type": "card_reward",
+        "options": [
+          "THUNDERCLAP",
+          "POMMEL_STRIKE",
+          "UPPERCUT",
+          "SKIP"
+        ],
+        "chosen": "UPPERCUT",
+        "details": "Drafted: UPPERCUT",
+        "thought": "בניית חפיסה: הוצעו [THUNDERCLAP, POMMEL_STRIKE, UPPERCUT, SKIP]. בחרתי ב-'UPPERCUT' לחיזוק הסינרגיה של החפיסה."
+      }
+    ],
+    "cards": [
+      "VICIOUS",
+      "DEMON_FORM",
+      "UPPERCUT"
+    ],
+    "hp_history": [
+      {
+        "floor": 1,
+        "hp": 80
+      },
+      {
+        "floor": 1,
+        "hp": 78
+      },
+      {
+        "floor": 1,
+        "hp": 65
+      },
+      {
+        "floor": 1,
+        "hp": 58
+      },
+      {
+        "floor": 1,
+        "hp": 50
+      },
+      {
+        "floor": 1,
+        "hp": 56
+      },
+      {
+        "floor": 2,
+        "hp": 50
+      },
+      {
+        "floor": 2,
+        "hp": 44
+      },
+      {
+        "floor": 2,
+        "hp": 50
+      },
+      {
+        "floor": 3,
+        "hp": 43
+      },
+      {
+        "floor": 3,
+        "hp": 35
+      },
+      {
+        "floor": 3,
+        "hp": 32
+      },
+      {
+        "floor": 3,
+        "hp": 29
+      },
+      {
+        "floor": 3,
+        "hp": 26
+      },
+      {
+        "floor": 3,
+        "hp": 32
+      },
+      {
+        "floor": 4,
+        "hp": 15
+      },
+      {
+        "floor": 4,
+        "hp": 1
+      },
+      {
+        "floor": 4,
+        "hp": 0
+      }
+    ],
+    "elo": 864.3,
+    "elo_change": 4.9,
+    "tier_badge": "L0: Baseline Policy"
+  },
+  {
+    "id": 65,
+    "timestamp": "2026-09-28T01:41:13.218998",
+    "agent_id": 5,
+    "character": "IRONCLAD",
+    "floor": 1,
+    "act": 1,
+    "hp_lost": 50,
+    "combats_won": 0,
+    "victory": 0,
+    "relics": [
+      "BURNING_BLOOD"
+    ],
+    "total_reward": -11.999999046325684,
+    "ascension": 0,
+    "path": [],
+    "choices": [],
+    "cards": [],
+    "hp_history": [],
+    "elo": 859.4,
+    "elo_change": 0.3,
+    "tier_badge": "L0: Baseline Policy"
+  },
+  {
+    "id": 64,
+    "timestamp": "2026-09-28T01:39:46.602669",
+    "agent_id": 0,
+    "character": "IRONCLAD",
+    "floor": 2,
+    "act": 1,
+    "hp_lost": 73,
+    "combats_won": 1,
+    "victory": 0,
+    "relics": [
+      "BURNING_BLOOD"
+    ],
+    "total_reward": -29.89999771118164,
+    "ascension": 0,
+    "path": [
+      {
+        "floor": 1,
+        "room": "combat",
+        "hp": 80
+      },
+      {
+        "floor": 1,
+        "room": "card_reward",
+        "hp": 13
+      },
+      {
+        "floor": 2,
+        "room": "combat",
+        "hp": 13
+      }
+    ],
+    "choices": [
+      {
+        "floor": 1,
+        "type": "card_reward",
+        "options": [
+          "SHRUG_IT_OFF",
+          "UPPERCUT",
+          "EVIL_EYE",
+          "SKIP"
+        ],
+        "chosen": "SHRUG_IT_OFF",
+        "details": "Drafted: SHRUG_IT_OFF",
+        "thought": "בניית חפיסה: הוצעו [SHRUG_IT_OFF, UPPERCUT, EVIL_EYE, SKIP]. בחרתי ב-'SHRUG_IT_OFF' לחיזוק הסינרגיה של החפיסה."
+      }
+    ],
+    "cards": [
+      "SHRUG_IT_OFF"
+    ],
+    "hp_history": [
+      {
+        "floor": 1,
+        "hp": 80
+      },
+      {
+        "floor": 1,
+        "hp": 69
+      },
+      {
+        "floor": 1,
+        "hp": 68
+      },
+      {
+        "floor": 1,
+        "hp": 55
+      },
+      {
+        "floor": 1,
+        "hp": 47
+      },
+      {
+        "floor": 1,
+        "hp": 27
+      },
+      {
+        "floor": 1,
+        "hp": 7
+      },
+      {
+        "floor": 1,
+        "hp": 13
+      },
+      {
+        "floor": 2,
+        "hp": 0
+      }
+    ],
+    "elo": 859.1,
+    "elo_change": 1.1,
+    "tier_badge": "L0: Baseline Policy"
+  },
+  {
+    "id": 63,
+    "timestamp": "2026-09-28T01:39:27.261005",
+    "agent_id": 7,
+    "character": "IRONCLAD",
+    "floor": 1,
+    "act": 1,
+    "hp_lost": 122,
+    "combats_won": 0,
+    "victory": 0,
+    "relics": [
+      "BURNING_BLOOD"
+    ],
+    "total_reward": -16.30000114440918,
+    "ascension": 0,
+    "path": [],
+    "choices": [],
+    "cards": [],
+    "hp_history": [],
+    "elo": 858.0,
+    "elo_change": -7.9,
+    "tier_badge": "L0: Baseline Policy"
+  },
+  {
+    "id": 62,
+    "timestamp": "2026-09-28T01:37:14.604207",
+    "agent_id": 6,
+    "character": "IRONCLAD",
+    "floor": 4,
+    "act": 1,
+    "hp_lost": 92,
+    "combats_won": 3,
+    "victory": 0,
+    "relics": [
+      "BURNING_BLOOD"
+    ],
+    "total_reward": -26.19999885559082,
+    "ascension": 0,
+    "path": [
+      {
+        "floor": 1,
+        "room": "combat",
+        "hp": 80
+      },
+      {
+        "floor": 1,
+        "room": "card_reward",
+        "hp": 59
+      },
+      {
+        "floor": 2,
+        "room": "combat",
+        "hp": 59
+      },
+      {
+        "floor": 2,
+        "room": "card_reward",
+        "hp": 31
+      },
+      {
+        "floor": 3,
+        "room": "combat",
+        "hp": 31
+      },
+      {
+        "floor": 3,
+        "room": "card_reward",
+        "hp": 21
+      },
+      {
+        "floor": 4,
+        "room": "combat",
+        "hp": 21
+      }
+    ],
+    "choices": [
+      {
+        "floor": 1,
+        "type": "card_reward",
+        "options": [
+          "STONE_ARMOR",
+          "IRON_WAVE",
+          "COLOSSUS",
+          "SKIP"
+        ],
+        "chosen": "COLOSSUS",
+        "details": "Drafted: COLOSSUS",
+        "thought": "בניית חפיסה: הוצעו [STONE_ARMOR, IRON_WAVE, COLOSSUS, SKIP]. בחרתי ב-'COLOSSUS' לחיזוק הסינרגיה של החפיסה."
+      },
+      {
+        "floor": 2,
+        "type": "card_reward",
+        "options": [
+          "INFLAME",
+          "IRON_WAVE",
+          "FLAME_BARRIER",
+          "SKIP"
+        ],
+        "chosen": "IRON_WAVE",
+        "details": "Drafted: IRON_WAVE",
+        "thought": "בניית חפיסה: הוצעו [INFLAME, IRON_WAVE, FLAME_BARRIER, SKIP]. בחרתי ב-'IRON_WAVE' לחיזוק הסינרגיה של החפיסה."
+      },
+      {
+        "floor": 3,
+        "type": "card_reward",
+        "options": [
+          "IRON_WAVE",
+          "POMMEL_STRIKE",
+          "BREAKTHROUGH",
+          "SKIP"
+        ],
+        "chosen": "IRON_WAVE",
+        "details": "Drafted: IRON_WAVE",
+        "thought": "בניית חפיסה: הוצעו [IRON_WAVE, POMMEL_STRIKE, BREAKTHROUGH, SKIP]. בחרתי ב-'IRON_WAVE' לחיזוק הסינרגיה של החפיסה."
+      }
+    ],
+    "cards": [
+      "COLOSSUS",
+      "IRON_WAVE"
+    ],
+    "hp_history": [
+      {
+        "floor": 1,
+        "hp": 80
+      },
+      {
+        "floor": 1,
+        "hp": 78
+      },
+      {
+        "floor": 1,
+        "hp": 68
+      },
+      {
+        "floor": 1,
+        "hp": 64
+      },
+      {
+        "floor": 1,
+        "hp": 53
+      },
+      {
+        "floor": 1,
+        "hp": 59
+      },
+      {
+        "floor": 2,
+        "hp": 55
+      },
+      {
+        "floor": 2,
+        "hp": 51
+      },
+      {
+        "floor": 2,
+        "hp": 47
+      },
+      {
+        "floor": 2,
+        "hp": 36
+      },
+      {
+        "floor": 2,
+        "hp": 25
+      },
+      {
+        "floor": 2,
+        "hp": 31
+      },
+      {
+        "floor": 3,
+        "hp": 24
+      },
+      {
+        "floor": 3,
+        "hp": 15
+      },
+      {
+        "floor": 3,
+        "hp": 21
+      },
+      {
+        "floor": 4,
+        "hp": 11
+      },
+      {
+        "floor": 4,
+        "hp": 6
+      },
+      {
+        "floor": 4,
+        "hp": 0
+      }
+    ],
+    "elo": 865.9,
+    "elo_change": 5.3,
+    "tier_badge": "L0: Baseline Policy"
+  },
+  {
+    "id": 61,
+    "timestamp": "2026-09-28T01:36:52.193041",
+    "agent_id": 1,
+    "character": "IRONCLAD",
+    "floor": 1,
+    "act": 1,
+    "hp_lost": 54,
+    "combats_won": 0,
+    "victory": 0,
+    "relics": [
+      "BURNING_BLOOD"
+    ],
+    "total_reward": -13.09999942779541,
+    "ascension": 0,
+    "path": [],
+    "choices": [],
+    "cards": [],
+    "hp_history": [],
+    "elo": 860.6,
+    "elo_change": -0.4,
+    "tier_badge": "L0: Baseline Policy"
+  },
+  {
+    "id": 60,
+    "timestamp": "2026-09-28T01:34:30.623660",
+    "agent_id": 5,
+    "character": "IRONCLAD",
+    "floor": 1,
+    "act": 1,
+    "hp_lost": 41,
+    "combats_won": 0,
+    "victory": 0,
+    "relics": [
+      "BURNING_BLOOD"
+    ],
+    "total_reward": -15.900001525878906,
+    "ascension": 0,
+    "path": [],
+    "choices": [],
+    "cards": [],
+    "hp_history": [],
+    "elo": 861.0,
+    "elo_change": 1.2,
+    "tier_badge": "L0: Baseline Policy"
+  },
+  {
+    "id": 59,
+    "timestamp": "2026-09-28T01:33:00.791488",
+    "agent_id": 4,
+    "character": "IRONCLAD",
+    "floor": 4,
+    "act": 1,
+    "hp_lost": 86,
+    "combats_won": 3,
+    "victory": 0,
+    "relics": [
+      "BURNING_BLOOD"
+    ],
+    "total_reward": -26.499998092651367,
+    "ascension": 0,
+    "path": [
+      {
+        "floor": 1,
+        "room": "combat",
+        "hp": 80
+      },
+      {
+        "floor": 1,
+        "room": "card_reward",
+        "hp": 56
+      },
+      {
+        "floor": 2,
+        "room": "combat",
+        "hp": 56
+      },
+      {
+        "floor": 2,
+        "room": "card_reward",
+        "hp": 40
+      },
+      {
+        "floor": 3,
+        "room": "combat",
+        "hp": 40
+      },
+      {
+        "floor": 3,
+        "room": "card_reward",
+        "hp": 16
+      },
+      {
+        "floor": 4,
+        "room": "combat",
+        "hp": 16
+      }
+    ],
+    "choices": [
+      {
+        "floor": 1,
+        "type": "card_reward",
+        "options": [
+          "ANGER",
+          "SPITE",
+          "TWIN_STRIKE",
+          "SKIP"
+        ],
+        "chosen": "SKIP",
+        "details": "Skipped Card Reward",
+        "thought": "דילוג מחושב: הוצעו [ANGER, SPITE, TWIN_STRIKE, SKIP]. אף קלף לא התאים לאסטרטגיה – דילוג לשמירה על חפיסה ממוקדת."
+      },
+      {
+        "floor": 1,
+        "type": "card_reward",
+        "options": [
+          "ANGER",
+          "SPITE",
+          "TWIN_STRIKE",
+          "SKIP"
+        ],
+        "chosen": "TWIN_STRIKE",
+        "details": "Drafted: TWIN_STRIKE",
+        "thought": "בניית חפיסה: הוצעו [ANGER, SPITE, TWIN_STRIKE, SKIP]. בחרתי ב-'TWIN_STRIKE' לחיזוק הסינרגיה של החפיסה."
+      },
+      {
+        "floor": 2,
+        "type": "card_reward",
+        "options": [
+          "TWIN_STRIKE",
+          "POMMEL_STRIKE",
+          "TAUNT",
+          "SKIP"
+        ],
+        "chosen": "TWIN_STRIKE",
+        "details": "Drafted: TWIN_STRIKE",
+        "thought": "בניית חפיסה: הוצעו [TWIN_STRIKE, POMMEL_STRIKE, TAUNT, SKIP]. בחרתי ב-'TWIN_STRIKE' לחיזוק הסינרגיה של החפיסה."
+      },
+      {
+        "floor": 3,
+        "type": "card_reward",
+        "options": [
+          "HEADBUTT",
+          "ANGER",
+          "IRON_WAVE",
+          "SKIP"
+        ],
+        "chosen": "ANGER",
+        "details": "Drafted: ANGER",
+        "thought": "בניית חפיסה: הוצעו [HEADBUTT, ANGER, IRON_WAVE, SKIP]. בחרתי ב-'ANGER' לחיזוק הסינרגיה של החפיסה."
+      }
+    ],
+    "cards": [
+      "TWIN_STRIKE",
+      "ANGER"
+    ],
+    "hp_history": [
+      {
+        "floor": 1,
+        "hp": 80
+      },
+      {
+        "floor": 1,
+        "hp": 78
+      },
+      {
+        "floor": 1,
+        "hp": 65
+      },
+      {
+        "floor": 1,
+        "hp": 63
+      },
+      {
+        "floor": 1,
+        "hp": 50
+      },
+      {
+        "floor": 1,
+        "hp": 56
+      },
+      {
+        "floor": 2,
+        "hp": 45
+      },
+      {
+        "floor": 2,
+        "hp": 34
+      },
+      {
+        "floor": 2,
+        "hp": 40
+      },
+      {
+        "floor": 3,
+        "hp": 29
+      },
+      {
+        "floor": 3,
+        "hp": 18
+      },
+      {
+        "floor": 3,
+        "hp": 10
+      },
+      {
+        "floor": 3,
+        "hp": 16
+      },
+      {
+        "floor": 4,
+        "hp": 12
+      },
+      {
+        "floor": 4,
+        "hp": 0
+      }
+    ],
+    "elo": 859.8,
+    "elo_change": 6.5,
+    "tier_badge": "L0: Baseline Policy"
+  },
+  {
+    "id": 58,
+    "timestamp": "2026-09-28T01:32:28.409093",
+    "agent_id": 0,
+    "character": "IRONCLAD",
+    "floor": 5,
+    "act": 1,
+    "hp_lost": 152,
+    "combats_won": 4,
+    "victory": 0,
+    "relics": [
+      "BURNING_BLOOD"
+    ],
+    "total_reward": -14.80000114440918,
+    "ascension": 0,
+    "path": [
+      {
+        "floor": 1,
+        "room": "combat",
+        "hp": 80
+      },
+      {
+        "floor": 1,
+        "room": "card_reward",
+        "hp": 63
+      },
+      {
+        "floor": 2,
+        "room": "combat",
+        "hp": 63
+      },
+      {
+        "floor": 2,
+        "room": "card_reward",
+        "hp": 39
+      },
+      {
+        "floor": 3,
+        "room": "combat",
+        "hp": 39
+      },
+      {
+        "floor": 3,
+        "room": "card_reward",
+        "hp": 31
+      },
+      {
+        "floor": 4,
+        "room": "combat",
+        "hp": 31
+      },
+      {
+        "floor": 4,
+        "room": "card_reward",
+        "hp": 14
+      },
+      {
+        "floor": 5,
+        "room": "combat",
+        "hp": 14
+      }
+    ],
+    "choices": [
+      {
+        "floor": 1,
+        "type": "card_reward",
+        "options": [
+          "SETUP_STRIKE",
+          "SHRUG_IT_OFF",
+          "UNRELENTING",
+          "SKIP"
+        ],
+        "chosen": "SETUP_STRIKE",
+        "details": "Drafted: SETUP_STRIKE",
+        "thought": "בניית חפיסה: הוצעו [SETUP_STRIKE, SHRUG_IT_OFF, UNRELENTING, SKIP]. בחרתי ב-'SETUP_STRIKE' לחיזוק הסינרגיה של החפיסה."
+      },
+      {
+        "floor": 2,
+        "type": "card_reward",
+        "options": [
+          "STONE_ARMOR",
+          "ANGER",
+          "SETUP_STRIKE",
+          "SKIP"
+        ],
+        "chosen": "SETUP_STRIKE",
+        "details": "Drafted: SETUP_STRIKE",
+        "thought": "בניית חפיסה: הוצעו [STONE_ARMOR, ANGER, SETUP_STRIKE, SKIP]. בחרתי ב-'SETUP_STRIKE' לחיזוק הסינרגיה של החפיסה."
+      },
+      {
+        "floor": 3,
+        "type": "card_reward",
+        "options": [
+          "BLUDGEON",
+          "FEEL_NO_PAIN",
+          "DISMANTLE",
+          "SKIP"
+        ],
+        "chosen": "DISMANTLE",
+        "details": "Drafted: DISMANTLE",
+        "thought": "בניית חפיסה: הוצעו [BLUDGEON, FEEL_NO_PAIN, DISMANTLE, SKIP]. בחרתי ב-'DISMANTLE' לחיזוק הסינרגיה של החפיסה."
+      },
+      {
+        "floor": 4,
+        "type": "card_reward",
+        "options": [
+          "INFLAME",
+          "IRON_WAVE",
+          "SETUP_STRIKE",
+          "SKIP"
+        ],
+        "chosen": "SETUP_STRIKE",
+        "details": "Drafted: SETUP_STRIKE",
+        "thought": "בניית חפיסה: הוצעו [INFLAME, IRON_WAVE, SETUP_STRIKE, SKIP]. בחרתי ב-'SETUP_STRIKE' לחיזוק הסינרגיה של החפיסה."
+      }
+    ],
+    "cards": [
+      "SETUP_STRIKE",
+      "DISMANTLE"
+    ],
+    "hp_history": [
+      {
+        "floor": 1,
+        "hp": 80
+      },
+      {
+        "floor": 1,
+        "hp": 72
+      },
+      {
+        "floor": 1,
+        "hp": 70
+      },
+      {
+        "floor": 1,
+        "hp": 57
+      },
+      {
+        "floor": 1,
+        "hp": 63
+      },
+      {
+        "floor": 2,
+        "hp": 51
+      },
+      {
+        "floor": 2,
+        "hp": 50
+      },
+      {
+        "floor": 2,
+        "hp": 36
+      },
+      {
+        "floor": 2,
+        "hp": 33
+      },
+      {
+        "floor": 2,
+        "hp": 39
+      },
+      {
+        "floor": 3,
+        "hp": 36
+      },
+      {
+        "floor": 3,
+        "hp": 33
+      },
+      {
+        "floor": 3,
+        "hp": 25
+      },
+      {
+        "floor": 3,
+        "hp": 31
+      },
+      {
+        "floor": 4,
+        "hp": 23
+      },
+      {
+        "floor": 4,
+        "hp": 11
+      },
+      {
+        "floor": 4,
+        "hp": 24
+      },
+      {
+        "floor": 4,
+        "hp": 17
+      },
+      {
+        "floor": 4,
+        "hp": 8
+      },
+      {
+        "floor": 4,
+        "hp": 14
+      },
+      {
+        "floor": 5,
+        "hp": 3
+      },
+      {
+        "floor": 5,
+        "hp": 0
+      }
+    ],
+    "elo": 853.3,
+    "elo_change": 3.0,
+    "tier_badge": "L0: Baseline Policy"
+  },
+  {
+    "id": 57,
+    "timestamp": "2026-09-28T01:31:51.856080",
+    "agent_id": 7,
+    "character": "IRONCLAD",
+    "floor": 1,
+    "act": 1,
+    "hp_lost": 85,
+    "combats_won": 0,
+    "victory": 0,
+    "relics": [
+      "BURNING_BLOOD"
+    ],
+    "total_reward": -16.80000114440918,
+    "ascension": 0,
+    "path": [],
+    "choices": [],
+    "cards": [],
+    "hp_history": [],
+    "elo": 850.3,
+    "elo_change": -3.0,
+    "tier_badge": "L0: Baseline Policy"
+  },
+  {
+    "id": 56,
+    "timestamp": "2026-09-28T01:29:40.712879",
+    "agent_id": 1,
+    "character": "IRONCLAD",
+    "floor": 5,
+    "act": 1,
+    "hp_lost": 114,
+    "combats_won": 3,
+    "victory": 0,
+    "relics": [
+      "BURNING_BLOOD"
+    ],
+    "total_reward": -9.69999885559082,
+    "ascension": 0,
+    "path": [
+      {
+        "floor": 1,
+        "room": "combat",
+        "hp": 80
+      },
+      {
+        "floor": 1,
+        "room": "card_reward",
+        "hp": 51
+      },
+      {
+        "floor": 2,
+        "room": "combat",
+        "hp": 51
+      },
+      {
+        "floor": 2,
+        "room": "card_reward",
+        "hp": 37
+      },
+      {
+        "floor": 3,
+        "room": "shop",
+        "hp": 37
+      },
+      {
+        "floor": 4,
+        "room": "combat",
+        "hp": 37
+      },
+      {
+        "floor": 4,
+        "room": "card_reward",
+        "hp": 27
+      },
+      {
+        "floor": 5,
+        "room": "combat",
+        "hp": 27
+      }
+    ],
+    "choices": [
+      {
+        "floor": 1,
+        "type": "card_reward",
+        "options": [
+          "TAUNT",
+          "UNRELENTING",
+          "HEADBUTT",
+          "SKIP"
+        ],
+        "chosen": "UNRELENTING",
+        "details": "Drafted: UNRELENTING",
+        "thought": "בניית חפיסה: הוצעו [TAUNT, UNRELENTING, HEADBUTT, SKIP]. בחרתי ב-'UNRELENTING' לחיזוק הסינרגיה של החפיסה."
+      },
+      {
+        "floor": 2,
+        "type": "card_reward",
+        "options": [
+          "HEMOKINESIS",
+          "BODY_SLAM",
+          "ARMAMENTS",
+          "SKIP"
+        ],
+        "chosen": "ARMAMENTS",
+        "details": "Drafted: ARMAMENTS",
+        "thought": "בניית חפיסה: הוצעו [HEMOKINESIS, BODY_SLAM, ARMAMENTS, SKIP]. בחרתי ב-'ARMAMENTS' לחיזוק הסינרגיה של החפיסה."
+      },
+      {
+        "floor": 3,
+        "type": "shop",
+        "chosen": "NMerchantCard",
+        "details": "Shop Action: NMerchantCard",
+        "thought": "רכישה בחנות: קניית 'NMerchantCard' לשדרוג מיידי."
+      },
+      {
+        "floor": 4,
+        "type": "card_reward",
+        "options": [
+          "THUNDERCLAP",
+          "TREMBLE",
+          "SWORD_BOOMERANG",
+          "SKIP"
+        ],
+        "chosen": "SWORD_BOOMERANG",
+        "details": "Drafted: SWORD_BOOMERANG",
+        "thought": "בניית חפיסה: הוצעו [THUNDERCLAP, TREMBLE, SWORD_BOOMERANG, SKIP]. בחרתי ב-'SWORD_BOOMERANG' לחיזוק הסינרגיה של החפיסה."
+      }
+    ],
+    "cards": [
+      "UNRELENTING",
+      "ARMAMENTS",
+      "SWORD_BOOMERANG"
+    ],
+    "hp_history": [
+      {
+        "floor": 1,
+        "hp": 80
+      },
+      {
+        "floor": 1,
+        "hp": 73
+      },
+      {
+        "floor": 1,
+        "hp": 70
+      },
+      {
+        "floor": 1,
+        "hp": 63
+      },
+      {
+        "floor": 1,
+        "hp": 60
+      },
+      {
+        "floor": 1,
+        "hp": 53
+      },
+      {
+        "floor": 1,
+        "hp": 45
+      },
+      {
+        "floor": 1,
+        "hp": 51
+      },
+      {
+        "floor": 2,
+        "hp": 44
+      },
+      {
+        "floor": 2,
+        "hp": 38
+      },
+      {
+        "floor": 2,
+        "hp": 34
+      },
+      {
+        "floor": 2,
+        "hp": 31
+      },
+      {
+        "floor": 2,
+        "hp": 37
+      },
+      {
+        "floor": 4,
+        "hp": 33
+      },
+      {
+        "floor": 4,
+        "hp": 22
+      },
+      {
+        "floor": 4,
+        "hp": 21
+      },
+      {
+        "floor": 4,
+        "hp": 27
+      },
+      {
+        "floor": 5,
+        "hp": 16
+      },
+      {
+        "floor": 5,
+        "hp": 0
+      }
+    ],
+    "elo": 853.3,
+    "elo_change": 6.0,
+    "tier_badge": "L0: Baseline Policy"
+  },
+  {
+    "id": 55,
+    "timestamp": "2026-09-28T01:29:17.411422",
+    "agent_id": 2,
+    "character": "IRONCLAD",
+    "floor": 1,
+    "act": 1,
+    "hp_lost": 183,
+    "combats_won": 0,
+    "victory": 0,
+    "relics": [
+      "BURNING_BLOOD"
+    ],
+    "total_reward": -10.199999809265137,
+    "ascension": 0,
+    "path": [],
+    "choices": [],
+    "cards": [],
+    "hp_history": [],
+    "elo": 847.3,
+    "elo_change": -10.7,
+    "tier_badge": "L0: Baseline Policy"
+  },
+  {
+    "id": 54,
+    "timestamp": "2026-09-28T01:27:42.156532",
+    "agent_id": 3,
+    "character": "IRONCLAD",
+    "floor": 3,
+    "act": 1,
+    "hp_lost": 90,
+    "combats_won": 2,
+    "victory": 0,
+    "relics": [
+      "BURNING_BLOOD"
+    ],
+    "total_reward": -41.39999771118164,
+    "ascension": 0,
+    "path": [
+      {
+        "floor": 1,
+        "room": "combat",
+        "hp": 80
+      },
+      {
+        "floor": 1,
+        "room": "card_reward",
+        "hp": 46
+      },
+      {
+        "floor": 2,
+        "room": "combat",
+        "hp": 46
+      },
+      {
+        "floor": 2,
+        "room": "card_reward",
+        "hp": 35
+      },
+      {
+        "floor": 3,
+        "room": "combat",
+        "hp": 35
+      }
+    ],
+    "choices": [
+      {
+        "floor": 1,
+        "type": "card_reward",
+        "options": [
+          "PERFECTED_STRIKE",
+          "COLOSSUS",
+          "HOWL_FROM_BEYOND",
+          "SKIP"
+        ],
+        "chosen": "COLOSSUS",
+        "details": "Drafted: COLOSSUS",
+        "thought": "בניית חפיסה: הוצעו [PERFECTED_STRIKE, COLOSSUS, HOWL_FROM_BEYOND, SKIP]. בחרתי ב-'COLOSSUS' לחיזוק הסינרגיה של החפיסה."
+      },
+      {
+        "floor": 2,
+        "type": "card_reward",
+        "options": [
+          "WHIRLWIND",
+          "UPPERCUT",
+          "COLOSSUS",
+          "SKIP"
+        ],
+        "chosen": "UPPERCUT",
+        "details": "Drafted: UPPERCUT",
+        "thought": "בניית חפיסה: הוצעו [WHIRLWIND, UPPERCUT, COLOSSUS, SKIP]. בחרתי ב-'UPPERCUT' לחיזוק הסינרגיה של החפיסה."
+      }
+    ],
+    "cards": [
+      "COLOSSUS",
+      "UPPERCUT"
+    ],
+    "hp_history": [
+      {
+        "floor": 1,
+        "hp": 80
+      },
+      {
+        "floor": 1,
+        "hp": 65
+      },
+      {
+        "floor": 1,
+        "hp": 61
+      },
+      {
+        "floor": 1,
+        "hp": 51
+      },
+      {
+        "floor": 1,
+        "hp": 48
+      },
+      {
+        "floor": 1,
+        "hp": 40
+      },
+      {
+        "floor": 1,
+        "hp": 46
+      },
+      {
+        "floor": 2,
+        "hp": 44
+      },
+      {
+        "floor": 2,
+        "hp": 38
+      },
+      {
+        "floor": 2,
+        "hp": 29
+      },
+      {
+        "floor": 2,
+        "hp": 35
+      },
+      {
+        "floor": 3,
+        "hp": 28
+      },
+      {
+        "floor": 3,
+        "hp": 15
+      },
+      {
+        "floor": 3,
+        "hp": 2
+      },
+      {
+        "floor": 3,
+        "hp": 0
+      }
+    ],
+    "elo": 858.0,
+    "elo_change": 2.8,
+    "tier_badge": "L0: Baseline Policy"
+  },
+  {
+    "id": 53,
+    "timestamp": "2026-09-28T01:26:19.476319",
+    "agent_id": 5,
+    "character": "IRONCLAD",
+    "floor": 4,
+    "act": 1,
+    "hp_lost": 185,
+    "combats_won": 4,
+    "victory": 0,
+    "relics": [
+      "BURNING_BLOOD"
+    ],
+    "total_reward": -17.0,
+    "ascension": 0,
+    "path": [
+      {
+        "floor": 1,
+        "room": "combat",
+        "hp": 80
+      },
+      {
+        "floor": 1,
+        "room": "card_reward",
+        "hp": 61
+      },
+      {
+        "floor": 2,
+        "room": "combat",
+        "hp": 61
+      },
+      {
+        "floor": 2,
+        "room": "card_reward",
+        "hp": 58
+      },
+      {
+        "floor": 3,
+        "room": "combat",
+        "hp": 58
+      },
+      {
+        "floor": 3,
+        "room": "card_reward",
+        "hp": 34
+      },
+      {
+        "floor": 4,
+        "room": "combat",
+        "hp": 34
+      }
+    ],
+    "choices": [
+      {
+        "floor": 1,
+        "type": "card_reward",
+        "options": [
+          "THUNDERCLAP",
+          "TWIN_STRIKE",
+          "BODY_SLAM",
+          "SKIP"
+        ],
+        "chosen": "BODY_SLAM",
+        "details": "Drafted: BODY_SLAM",
+        "thought": "בניית חפיסה: הוצעו [THUNDERCLAP, TWIN_STRIKE, BODY_SLAM, SKIP]. בחרתי ב-'BODY_SLAM' לחיזוק הסינרגיה של החפיסה."
+      },
+      {
+        "floor": 2,
+        "type": "card_reward",
+        "options": [
+          "POMMEL_STRIKE",
+          "BREAKTHROUGH",
+          "HEADBUTT",
+          "SKIP"
+        ],
+        "chosen": "HEADBUTT",
+        "details": "Drafted: HEADBUTT",
+        "thought": "בניית חפיסה: הוצעו [POMMEL_STRIKE, BREAKTHROUGH, HEADBUTT, SKIP]. בחרתי ב-'HEADBUTT' לחיזוק הסינרגיה של החפיסה."
+      },
+      {
+        "floor": 3,
+        "type": "card_reward",
+        "options": [
+          "FEED",
+          "FEEL_NO_PAIN",
+          "ARMAMENTS",
+          "SKIP"
+        ],
+        "chosen": "FEED",
+        "details": "Drafted: FEED",
+        "thought": "בניית חפיסה: הוצעו [FEED, FEEL_NO_PAIN, ARMAMENTS, SKIP]. בחרתי ב-'FEED' לחיזוק הסינרגיה של החפיסה."
+      }
+    ],
+    "cards": [
+      "BODY_SLAM",
+      "HEADBUTT",
+      "FEED"
+    ],
+    "hp_history": [
+      {
+        "floor": 1,
+        "hp": 80
+      },
+      {
+        "floor": 1,
+        "hp": 73
+      },
+      {
+        "floor": 1,
+        "hp": 72
+      },
+      {
+        "floor": 1,
+        "hp": 58
+      },
+      {
+        "floor": 1,
+        "hp": 55
+      },
+      {
+        "floor": 1,
+        "hp": 61
+      },
+      {
+        "floor": 2,
+        "hp": 73
+      },
+      {
+        "floor": 2,
+        "hp": 66
+      },
+      {
+        "floor": 2,
+        "hp": 58
+      },
+      {
+        "floor": 2,
+        "hp": 55
+      },
+      {
+        "floor": 2,
+        "hp": 52
+      },
+      {
+        "floor": 2,
+        "hp": 58
+      },
+      {
+        "floor": 3,
+        "hp": 51
+      },
+      {
+        "floor": 3,
+        "hp": 43
+      },
+      {
+        "floor": 3,
+        "hp": 41
+      },
+      {
+        "floor": 3,
+        "hp": 28
+      },
+      {
+        "floor": 3,
+        "hp": 34
+      },
+      {
+        "floor": 4,
+        "hp": 25
+      },
+      {
+        "floor": 4,
+        "hp": 14
+      },
+      {
+        "floor": 4,
+        "hp": 0
+      }
+    ],
+    "elo": 855.2,
+    "elo_change": -0.5,
+    "tier_badge": "L0: Baseline Policy"
+  },
+  {
+    "id": 52,
+    "timestamp": "2026-09-28T01:25:28.498083",
+    "agent_id": 4,
+    "character": "IRONCLAD",
+    "floor": 4,
+    "act": 1,
+    "hp_lost": 148,
+    "combats_won": 3,
+    "victory": 0,
+    "relics": [
+      "BURNING_BLOOD"
+    ],
+    "total_reward": -15.80000114440918,
+    "ascension": 0,
+    "path": [
+      {
+        "floor": 1,
+        "room": "combat",
+        "hp": 80
+      },
+      {
+        "floor": 1,
+        "room": "card_reward",
+        "hp": 76
+      },
+      {
+        "floor": 2,
+        "room": "combat",
+        "hp": 76
+      },
+      {
+        "floor": 2,
+        "room": "card_reward",
+        "hp": 16
+      },
+      {
+        "floor": 3,
+        "room": "shop",
+        "hp": 16
+      },
+      {
+        "floor": 4,
+        "room": "combat",
+        "hp": 16
+      }
+    ],
+    "choices": [
+      {
+        "floor": 1,
+        "type": "card_reward",
+        "options": [
+          "SETUP_STRIKE",
+          "FEEL_NO_PAIN",
+          "TRUE_GRIT",
+          "SKIP"
+        ],
+        "chosen": "SKIP",
+        "details": "Skipped Card Reward",
+        "thought": "דילוג מחושב: הוצעו [SETUP_STRIKE, FEEL_NO_PAIN, TRUE_GRIT, SKIP]. אף קלף לא התאים לאסטרטגיה – דילוג לשמירה על חפיסה ממוקדת."
+      },
+      {
+        "floor": 1,
+        "type": "card_reward",
+        "options": [
+          "SETUP_STRIKE",
+          "FEEL_NO_PAIN",
+          "TRUE_GRIT",
+          "SKIP"
+        ],
+        "chosen": "SETUP_STRIKE",
+        "details": "Drafted: SETUP_STRIKE",
+        "thought": "בניית חפיסה: הוצעו [SETUP_STRIKE, FEEL_NO_PAIN, TRUE_GRIT, SKIP]. בחרתי ב-'SETUP_STRIKE' לחיזוק הסינרגיה של החפיסה."
+      },
+      {
+        "floor": 2,
+        "type": "card_reward",
+        "options": [
+          "ARMAMENTS",
+          "HEADBUTT",
+          "SHRUG_IT_OFF",
+          "SKIP"
+        ],
+        "chosen": "HEADBUTT",
+        "details": "Drafted: HEADBUTT",
+        "thought": "בניית חפיסה: הוצעו [ARMAMENTS, HEADBUTT, SHRUG_IT_OFF, SKIP]. בחרתי ב-'HEADBUTT' לחיזוק הסינרגיה של החפיסה."
+      },
+      {
+        "floor": 3,
+        "type": "shop",
+        "chosen": "NMerchantCard",
+        "details": "Shop Action: NMerchantCard",
+        "thought": "רכישה בחנות: קניית 'NMerchantCard' לשדרוג מיידי."
+      }
+    ],
+    "cards": [
+      "SETUP_STRIKE",
+      "HEADBUTT"
+    ],
+    "hp_history": [
+      {
+        "floor": 1,
+        "hp": 80
+      },
+      {
+        "floor": 1,
+        "hp": 72
+      },
+      {
+        "floor": 1,
+        "hp": 70
+      },
+      {
+        "floor": 1,
+        "hp": 76
+      },
+      {
+        "floor": 2,
+        "hp": 64
+      },
+      {
+        "floor": 2,
+        "hp": 58
+      },
+      {
+        "floor": 2,
+        "hp": 44
+      },
+      {
+        "floor": 2,
+        "hp": 36
+      },
+      {
+        "floor": 2,
+        "hp": 20
+      },
+      {
+        "floor": 2,
+        "hp": 10
+      },
+      {
+        "floor": 2,
+        "hp": 16
+      },
+      {
+        "floor": 4,
+        "hp": 6
+      },
+      {
+        "floor": 4,
+        "hp": 0
+      }
+    ],
+    "elo": 855.7,
+    "elo_change": -0.3,
+    "tier_badge": "L0: Baseline Policy"
+  },
+  {
+    "id": 51,
+    "timestamp": "2026-09-28T01:24:23.716694",
+    "agent_id": 6,
+    "character": "IRONCLAD",
+    "floor": 4,
+    "act": 1,
+    "hp_lost": 240,
+    "combats_won": 3,
+    "victory": 0,
+    "relics": [
+      "BURNING_BLOOD"
+    ],
+    "total_reward": -18.900001525878906,
+    "ascension": 0,
+    "path": [
+      {
+        "floor": 1,
+        "room": "combat",
+        "hp": 80
+      },
+      {
+        "floor": 1,
+        "room": "card_reward",
+        "hp": 53
+      },
+      {
+        "floor": 2,
+        "room": "combat",
+        "hp": 53
+      },
+      {
+        "floor": 2,
+        "room": "card_reward",
+        "hp": 51
+      },
+      {
+        "floor": 3,
+        "room": "combat",
+        "hp": 51
+      },
+      {
+        "floor": 3,
+        "room": "card_reward",
+        "hp": 46
+      },
+      {
+        "floor": 4,
+        "room": "combat",
+        "hp": 46
+      }
+    ],
+    "choices": [
+      {
+        "floor": 1,
+        "type": "card_reward",
+        "options": [
+          "SECOND_WIND",
+          "BREAKTHROUGH",
+          "STAMPEDE",
+          "SKIP"
+        ],
+        "chosen": "SECOND_WIND",
+        "details": "Drafted: SECOND_WIND",
+        "thought": "בניית חפיסה: הוצעו [SECOND_WIND, BREAKTHROUGH, STAMPEDE, SKIP]. בחרתי ב-'SECOND_WIND' לחיזוק הסינרגיה של החפיסה."
+      },
+      {
+        "floor": 2,
+        "type": "card_reward",
+        "options": [
+          "BULLY",
+          "PERFECTED_STRIKE",
+          "HEMOKINESIS",
+          "SKIP"
+        ],
+        "chosen": "BULLY",
+        "details": "Drafted: BULLY",
+        "thought": "בניית חפיסה: הוצעו [BULLY, PERFECTED_STRIKE, HEMOKINESIS, SKIP]. בחרתי ב-'BULLY' לחיזוק הסינרגיה של החפיסה."
+      },
+      {
+        "floor": 3,
+        "type": "card_reward",
+        "options": [
+          "ANGER",
+          "STONE_ARMOR",
+          "THUNDERCLAP",
+          "SKIP"
+        ],
+        "chosen": "THUNDERCLAP",
+        "details": "Drafted: THUNDERCLAP",
+        "thought": "בניית חפיסה: הוצעו [ANGER, STONE_ARMOR, THUNDERCLAP, SKIP]. בחרתי ב-'THUNDERCLAP' לחיזוק הסינרגיה של החפיסה."
+      }
+    ],
+    "cards": [
+      "SECOND_WIND",
+      "BULLY",
+      "THUNDERCLAP"
+    ],
+    "hp_history": [
+      {
+        "floor": 1,
+        "hp": 80
+      },
+      {
+        "floor": 1,
+        "hp": 69
+      },
+      {
+        "floor": 1,
+        "hp": 63
+      },
+      {
+        "floor": 1,
+        "hp": 60
+      },
+      {
+        "floor": 1,
+        "hp": 47
+      },
+      {
+        "floor": 1,
+        "hp": 53
+      },
+      {
+        "floor": 2,
+        "hp": 45
+      },
+      {
+        "floor": 2,
+        "hp": 51
+      },
+      {
+        "floor": 3,
+        "hp": 44
+      },
+      {
+        "floor": 3,
+        "hp": 40
+      },
+      {
+        "floor": 3,
+        "hp": 46
+      },
+      {
+        "floor": 4,
+        "hp": 44
+      },
+      {
+        "floor": 4,
+        "hp": 22
+      },
+      {
+        "floor": 4,
+        "hp": 10
+      },
+      {
+        "floor": 4,
+        "hp": 0
+      }
+    ],
+    "elo": 856.0,
+    "elo_change": -1.8,
+    "tier_badge": "L0: Baseline Policy"
+  },
+  {
+    "id": 50,
+    "timestamp": "2026-09-28T01:24:23.692675",
+    "agent_id": 2,
+    "character": "IRONCLAD",
+    "floor": 1,
+    "act": 1,
+    "hp_lost": 116,
+    "combats_won": 0,
+    "victory": 0,
+    "relics": [
+      "BURNING_BLOOD"
+    ],
+    "total_reward": -19.400001525878906,
+    "ascension": 0,
+    "path": [],
+    "choices": [],
+    "cards": [],
+    "hp_history": [],
+    "elo": 857.8,
+    "elo_change": -7.3,
+    "tier_badge": "L0: Baseline Policy"
+  },
+  {
+    "id": 49,
+    "timestamp": "2026-09-28T01:22:36.995009",
+    "agent_id": 7,
+    "character": "IRONCLAD",
+    "floor": 4,
+    "act": 1,
+    "hp_lost": 225,
+    "combats_won": 3,
+    "victory": 0,
+    "relics": [
+      "BURNING_BLOOD"
+    ],
+    "total_reward": -19.5,
+    "ascension": 0,
+    "path": [
+      {
+        "floor": 1,
+        "room": "combat",
+        "hp": 80
+      },
+      {
+        "floor": 1,
+        "room": "card_reward",
+        "hp": 62
+      },
+      {
+        "floor": 2,
+        "room": "combat",
+        "hp": 62
+      },
+      {
+        "floor": 2,
+        "room": "card_reward",
+        "hp": 46
+      },
+      {
+        "floor": 3,
+        "room": "combat",
+        "hp": 46
+      },
+      {
+        "floor": 3,
+        "room": "card_reward",
+        "hp": 35
+      },
+      {
+        "floor": 4,
+        "room": "combat",
+        "hp": 35
+      }
+    ],
+    "choices": [
+      {
+        "floor": 1,
+        "type": "card_reward",
+        "options": [
+          "SHRUG_IT_OFF",
+          "TREMBLE",
+          "BREAKTHROUGH",
+          "SKIP"
+        ],
+        "chosen": "SKIP",
+        "details": "Skipped Card Reward",
+        "thought": "דילוג מחושב: הוצעו [SHRUG_IT_OFF, TREMBLE, BREAKTHROUGH, SKIP]. אף קלף לא התאים לאסטרטגיה – דילוג לשמירה על חפיסה ממוקדת."
+      },
+      {
+        "floor": 1,
+        "type": "card_reward",
+        "options": [
+          "SHRUG_IT_OFF",
+          "TREMBLE",
+          "BREAKTHROUGH",
+          "SKIP"
+        ],
+        "chosen": "TREMBLE",
+        "details": "Drafted: TREMBLE",
+        "thought": "בניית חפיסה: הוצעו [SHRUG_IT_OFF, TREMBLE, BREAKTHROUGH, SKIP]. בחרתי ב-'TREMBLE' לחיזוק הסינרגיה של החפיסה."
+      },
+      {
+        "floor": 2,
+        "type": "card_reward",
+        "options": [
+          "BREAKTHROUGH",
+          "TREMBLE",
+          "STONE_ARMOR",
+          "SKIP"
+        ],
+        "chosen": "TREMBLE",
+        "details": "Drafted: TREMBLE",
+        "thought": "בניית חפיסה: הוצעו [BREAKTHROUGH, TREMBLE, STONE_ARMOR, SKIP]. בחרתי ב-'TREMBLE' לחיזוק הסינרגיה של החפיסה."
+      },
+      {
+        "floor": 3,
+        "type": "card_reward",
+        "options": [
+          "TWIN_STRIKE",
+          "POMMEL_STRIKE",
+          "HAVOC",
+          "SKIP"
+        ],
+        "chosen": "SKIP",
+        "details": "Skipped Card Reward",
+        "thought": "דילוג מחושב: הוצעו [TWIN_STRIKE, POMMEL_STRIKE, HAVOC, SKIP]. אף קלף לא התאים לאסטרטגיה – דילוג לשמירה על חפיסה ממוקדת."
+      },
+      {
+        "floor": 3,
+        "type": "card_reward",
+        "options": [
+          "TWIN_STRIKE",
+          "POMMEL_STRIKE",
+          "HAVOC",
+          "SKIP"
+        ],
+        "chosen": "POMMEL_STRIKE",
+        "details": "Drafted: POMMEL_STRIKE",
+        "thought": "בניית חפיסה: הוצעו [TWIN_STRIKE, POMMEL_STRIKE, HAVOC, SKIP]. בחרתי ב-'POMMEL_STRIKE' לחיזוק הסינרגיה של החפיסה."
+      }
+    ],
+    "cards": [
+      "TREMBLE",
+      "POMMEL_STRIKE"
+    ],
+    "hp_history": [
+      {
+        "floor": 1,
+        "hp": 80
+      },
+      {
+        "floor": 1,
+        "hp": 76
+      },
+      {
+        "floor": 1,
+        "hp": 70
+      },
+      {
+        "floor": 1,
+        "hp": 64
+      },
+      {
+        "floor": 1,
+        "hp": 56
+      },
+      {
+        "floor": 1,
+        "hp": 62
+      },
+      {
+        "floor": 2,
+        "hp": 60
+      },
+      {
+        "floor": 2,
+        "hp": 53
+      },
+      {
+        "floor": 2,
+        "hp": 46
+      },
+      {
+        "floor": 3,
+        "hp": 34
+      },
+      {
+        "floor": 3,
+        "hp": 33
+      },
+      {
+        "floor": 3,
+        "hp": 29
+      },
+      {
+        "floor": 3,
+        "hp": 35
+      },
+      {
+        "floor": 4,
+        "hp": 23
+      },
+      {
+        "floor": 4,
+        "hp": 20
+      },
+      {
+        "floor": 4,
+        "hp": 4
+      },
+      {
+        "floor": 4,
+        "hp": 2
+      },
+      {
+        "floor": 4,
+        "hp": 0
+      }
+    ],
+    "elo": 865.1,
+    "elo_change": -2.7,
+    "tier_badge": "L0: Baseline Policy"
+  },
+  {
+    "id": 48,
+    "timestamp": "2026-09-28T01:21:31.048644",
+    "agent_id": 3,
+    "character": "IRONCLAD",
+    "floor": 3,
+    "act": 1,
+    "hp_lost": 81,
+    "combats_won": 2,
+    "victory": 0,
+    "relics": [
+      "BURNING_BLOOD"
+    ],
+    "total_reward": -29.700000762939453,
+    "ascension": 0,
+    "path": [
+      {
+        "floor": 1,
+        "room": "combat",
+        "hp": 80
+      },
+      {
+        "floor": 1,
+        "room": "card_reward",
+        "hp": 51
+      },
+      {
+        "floor": 2,
+        "room": "combat",
+        "hp": 51
+      },
+      {
+        "floor": 2,
+        "room": "card_reward",
+        "hp": 13
+      },
+      {
+        "floor": 3,
+        "room": "combat",
+        "hp": 13
+      }
+    ],
+    "choices": [
+      {
+        "floor": 1,
+        "type": "card_reward",
+        "options": [
+          "INFLAME",
+          "THUNDERCLAP",
+          "BODY_SLAM",
+          "SKIP"
+        ],
+        "chosen": "INFLAME",
+        "details": "Drafted: INFLAME",
+        "thought": "בניית חפיסה: הוצעו [INFLAME, THUNDERCLAP, BODY_SLAM, SKIP]. בחרתי ב-'INFLAME' לחיזוק הסינרגיה של החפיסה."
+      },
+      {
+        "floor": 2,
+        "type": "card_reward",
+        "options": [
+          "BREAKTHROUGH",
+          "BLOODLETTING",
+          "SHRUG_IT_OFF",
+          "SKIP"
+        ],
+        "chosen": "SHRUG_IT_OFF",
+        "details": "Drafted: SHRUG_IT_OFF",
+        "thought": "בניית חפיסה: הוצעו [BREAKTHROUGH, BLOODLETTING, SHRUG_IT_OFF, SKIP]. בחרתי ב-'SHRUG_IT_OFF' לחיזוק הסינרגיה של החפיסה."
+      }
+    ],
+    "cards": [
+      "INFLAME",
+      "SHRUG_IT_OFF"
+    ],
+    "hp_history": [
+      {
+        "floor": 1,
+        "hp": 80
+      },
+      {
+        "floor": 1,
+        "hp": 68
+      },
+      {
+        "floor": 1,
+        "hp": 62
+      },
+      {
+        "floor": 1,
+        "hp": 53
+      },
+      {
+        "floor": 1,
+        "hp": 45
+      },
+      {
+        "floor": 1,
+        "hp": 51
+      },
+      {
+        "floor": 2,
+        "hp": 47
+      },
+      {
+        "floor": 2,
+        "hp": 36
+      },
+      {
+        "floor": 2,
+        "hp": 25
+      },
+      {
+        "floor": 2,
+        "hp": 7
+      },
+      {
+        "floor": 2,
+        "hp": 13
+      },
+      {
+        "floor": 3,
+        "hp": 11
+      },
+      {
+        "floor": 3,
+        "hp": 0
+      }
+    ],
+    "elo": 867.8,
+    "elo_change": 2.9,
+    "tier_badge": "L0: Baseline Policy"
+  },
+  {
+    "id": 47,
+    "timestamp": "2026-09-28T01:21:08.260219",
+    "agent_id": 1,
+    "character": "IRONCLAD",
+    "floor": 1,
+    "act": 1,
+    "hp_lost": 32,
+    "combats_won": 0,
+    "victory": 0,
+    "relics": [
+      "BURNING_BLOOD"
+    ],
+    "total_reward": -24.30000114440918,
+    "ascension": 0,
+    "path": [],
+    "choices": [],
+    "cards": [],
+    "hp_history": [],
+    "elo": 864.9,
+    "elo_change": 1.9,
+    "tier_badge": "L0: Baseline Policy"
+  },
+  {
+    "id": 46,
+    "timestamp": "2026-09-28T01:19:34.875019",
+    "agent_id": 0,
+    "character": "IRONCLAD",
+    "floor": 1,
+    "act": 1,
+    "hp_lost": 38,
+    "combats_won": 0,
+    "victory": 0,
+    "relics": [
+      "BURNING_BLOOD"
+    ],
+    "total_reward": -23.799999237060547,
+    "ascension": 0,
+    "path": [],
+    "choices": [],
+    "cards": [],
+    "hp_history": [],
+    "elo": 863.0,
+    "elo_change": 1.3,
+    "tier_badge": "L0: Baseline Policy"
+  },
+  {
+    "id": 45,
+    "timestamp": "2026-09-28T01:17:21.876223",
+    "agent_id": 2,
+    "character": "IRONCLAD",
+    "floor": 1,
+    "act": 1,
+    "hp_lost": 64,
+    "combats_won": 0,
+    "victory": 0,
+    "relics": [
+      "BURNING_BLOOD"
+    ],
+    "total_reward": -16.0,
+    "ascension": 0,
+    "path": [],
+    "choices": [],
+    "cards": [],
+    "hp_history": [],
+    "elo": 861.7,
+    "elo_change": -1.7,
+    "tier_badge": "L0: Baseline Policy"
+  },
+  {
+    "id": 44,
+    "timestamp": "2026-09-28T01:15:56.353498",
+    "agent_id": 4,
+    "character": "IRONCLAD",
+    "floor": 1,
+    "act": 1,
+    "hp_lost": 62,
+    "combats_won": 0,
+    "victory": 0,
+    "relics": [
+      "BURNING_BLOOD"
+    ],
+    "total_reward": -11.700000762939453,
+    "ascension": 0,
+    "path": [],
+    "choices": [],
+    "cards": [],
+    "hp_history": [],
+    "elo": 863.4,
+    "elo_change": -1.6,
+    "tier_badge": "L0: Baseline Policy"
+  },
+  {
+    "id": 43,
+    "timestamp": "2026-09-28T01:13:25.428284",
+    "agent_id": 5,
+    "character": "IRONCLAD",
+    "floor": 1,
+    "act": 1,
+    "hp_lost": 89,
+    "combats_won": 0,
+    "victory": 0,
+    "relics": [
+      "BURNING_BLOOD"
+    ],
+    "total_reward": -10.700000762939453,
+    "ascension": 0,
+    "path": [],
+    "choices": [],
+    "cards": [],
+    "hp_history": [],
+    "elo": 865.0,
+    "elo_change": -4.9,
+    "tier_badge": "L0: Baseline Policy"
+  },
+  {
+    "id": 42,
+    "timestamp": "2026-09-28T01:12:00.308761",
+    "agent_id": 3,
+    "character": "IRONCLAD",
+    "floor": 4,
+    "act": 1,
+    "hp_lost": 141,
+    "combats_won": 3,
+    "victory": 0,
+    "relics": [
+      "BURNING_BLOOD"
+    ],
+    "total_reward": -15.399999618530273,
+    "ascension": 0,
+    "path": [
+      {
+        "floor": 1,
+        "room": "combat",
+        "hp": 80
+      },
+      {
+        "floor": 1,
+        "room": "card_reward",
+        "hp": 75
+      },
+      {
+        "floor": 2,
+        "room": "combat",
+        "hp": 75
+      },
+      {
+        "floor": 2,
+        "room": "card_reward",
+        "hp": 52
+      },
+      {
+        "floor": 3,
+        "room": "combat",
+        "hp": 52
+      },
+      {
+        "floor": 3,
+        "room": "card_reward",
+        "hp": 35
+      },
+      {
+        "floor": 4,
+        "room": "combat",
+        "hp": 35
+      }
+    ],
+    "choices": [
+      {
+        "floor": 1,
+        "type": "card_reward",
+        "options": [
+          "SWORD_BOOMERANG",
+          "IRON_WAVE",
+          "INFLAME",
+          "SKIP"
+        ],
+        "chosen": "IRON_WAVE",
+        "details": "Drafted: IRON_WAVE",
+        "thought": "בניית חפיסה: הוצעו [SWORD_BOOMERANG, IRON_WAVE, INFLAME, SKIP]. בחרתי ב-'IRON_WAVE' לחיזוק הסינרגיה של החפיסה."
+      },
+      {
+        "floor": 2,
+        "type": "card_reward",
+        "options": [
+          "ARMAMENTS",
+          "TREMBLE",
+          "POMMEL_STRIKE",
+          "SKIP"
+        ],
+        "chosen": "SKIP",
+        "details": "Skipped Card Reward",
+        "thought": "דילוג מחושב: הוצעו [ARMAMENTS, TREMBLE, POMMEL_STRIKE, SKIP]. אף קלף לא התאים לאסטרטגיה – דילוג לשמירה על חפיסה ממוקדת."
+      },
+      {
+        "floor": 2,
+        "type": "card_reward",
+        "options": [
+          "ARMAMENTS",
+          "TREMBLE",
+          "POMMEL_STRIKE",
+          "SKIP"
+        ],
+        "chosen": "POMMEL_STRIKE",
+        "details": "Drafted: POMMEL_STRIKE",
+        "thought": "בניית חפיסה: הוצעו [ARMAMENTS, TREMBLE, POMMEL_STRIKE, SKIP]. בחרתי ב-'POMMEL_STRIKE' לחיזוק הסינרגיה של החפיסה."
+      },
+      {
+        "floor": 3,
+        "type": "card_reward",
+        "options": [
+          "UNMOVABLE",
+          "POMMEL_STRIKE",
+          "SHRUG_IT_OFF",
+          "SKIP"
+        ],
+        "chosen": "SHRUG_IT_OFF",
+        "details": "Drafted: SHRUG_IT_OFF",
+        "thought": "בניית חפיסה: הוצעו [UNMOVABLE, POMMEL_STRIKE, SHRUG_IT_OFF, SKIP]. בחרתי ב-'SHRUG_IT_OFF' לחיזוק הסינרגיה של החפיסה."
+      }
+    ],
+    "cards": [
+      "IRON_WAVE",
+      "POMMEL_STRIKE",
+      "SHRUG_IT_OFF"
+    ],
+    "hp_history": [
+      {
+        "floor": 1,
+        "hp": 80
+      },
+      {
+        "floor": 1,
+        "hp": 69
+      },
+      {
+        "floor": 1,
+        "hp": 75
+      },
+      {
+        "floor": 2,
+        "hp": 65
+      },
+      {
+        "floor": 2,
+        "hp": 50
+      },
+      {
+        "floor": 2,
+        "hp": 46
+      },
+      {
+        "floor": 2,
+        "hp": 52
+      },
+      {
+        "floor": 3,
+        "hp": 45
+      },
+      {
+        "floor": 3,
+        "hp": 42
+      },
+      {
+        "floor": 3,
+        "hp": 29
+      },
+      {
+        "floor": 3,
+        "hp": 35
+      },
+      {
+        "floor": 4,
+        "hp": 14
+      },
+      {
+        "floor": 4,
+        "hp": 5
+      },
+      {
+        "floor": 4,
+        "hp": 2
+      },
+      {
+        "floor": 4,
+        "hp": 0
+      }
+    ],
+    "elo": 869.9,
+    "elo_change": -0.9,
+    "tier_badge": "L0: Baseline Policy"
+  },
+  {
+    "id": 41,
+    "timestamp": "2026-09-28T01:12:00.293837",
+    "agent_id": 0,
+    "character": "IRONCLAD",
+    "floor": 4,
+    "act": 1,
+    "hp_lost": 94,
+    "combats_won": 3,
+    "victory": 0,
+    "relics": [
+      "BURNING_BLOOD"
+    ],
+    "total_reward": -24.0,
+    "ascension": 0,
+    "path": [
+      {
+        "floor": 1,
+        "room": "combat",
+        "hp": 80
+      },
+      {
+        "floor": 1,
+        "room": "card_reward",
+        "hp": 56
+      },
+      {
+        "floor": 2,
+        "room": "combat",
+        "hp": 56
+      },
+      {
+        "floor": 2,
+        "room": "card_reward",
+        "hp": 37
+      },
+      {
+        "floor": 3,
+        "room": "combat",
+        "hp": 37
+      },
+      {
+        "floor": 3,
+        "room": "card_reward",
+        "hp": 23
+      },
+      {
+        "floor": 4,
+        "room": "combat",
+        "hp": 23
+      }
+    ],
+    "choices": [
+      {
+        "floor": 1,
+        "type": "card_reward",
+        "options": [
+          "TAUNT",
+          "SETUP_STRIKE",
+          "DISMANTLE",
+          "SKIP"
+        ],
+        "chosen": "TAUNT",
+        "details": "Drafted: TAUNT",
+        "thought": "בניית חפיסה: הוצעו [TAUNT, SETUP_STRIKE, DISMANTLE, SKIP]. בחרתי ב-'TAUNT' לחיזוק הסינרגיה של החפיסה."
+      },
+      {
+        "floor": 2,
+        "type": "card_reward",
+        "options": [
+          "BLOODLETTING",
+          "SHRUG_IT_OFF",
+          "BREAKTHROUGH",
+          "SKIP"
+        ],
+        "chosen": "SKIP",
+        "details": "Skipped Card Reward",
+        "thought": "דילוג מחושב: הוצעו [BLOODLETTING, SHRUG_IT_OFF, BREAKTHROUGH, SKIP]. אף קלף לא התאים לאסטרטגיה – דילוג לשמירה על חפיסה ממוקדת."
+      },
+      {
+        "floor": 2,
+        "type": "card_reward",
+        "options": [
+          "BLOODLETTING",
+          "SHRUG_IT_OFF",
+          "BREAKTHROUGH",
+          "SKIP"
+        ],
+        "chosen": "SKIP",
+        "details": "Skipped Card Reward",
+        "thought": "דילוג מחושב: הוצעו [BLOODLETTING, SHRUG_IT_OFF, BREAKTHROUGH, SKIP]. אף קלף לא התאים לאסטרטגיה – דילוג לשמירה על חפיסה ממוקדת."
+      },
+      {
+        "floor": 2,
+        "type": "card_reward",
+        "options": [
+          "BLOODLETTING",
+          "SHRUG_IT_OFF",
+          "BREAKTHROUGH",
+          "SKIP"
+        ],
+        "chosen": "BREAKTHROUGH",
+        "details": "Drafted: BREAKTHROUGH",
+        "thought": "בניית חפיסה: הוצעו [BLOODLETTING, SHRUG_IT_OFF, BREAKTHROUGH, SKIP]. בחרתי ב-'BREAKTHROUGH' לחיזוק הסינרגיה של החפיסה."
+      },
+      {
+        "floor": 3,
+        "type": "card_reward",
+        "options": [
+          "BODY_SLAM",
+          "BULLY",
+          "SETUP_STRIKE",
+          "SKIP"
+        ],
+        "chosen": "SKIP",
+        "details": "Skipped Card Reward",
+        "thought": "דילוג מחושב: הוצעו [BODY_SLAM, BULLY, SETUP_STRIKE, SKIP]. אף קלף לא התאים לאסטרטגיה – דילוג לשמירה על חפיסה ממוקדת."
+      },
+      {
+        "floor": 3,
+        "type": "card_reward",
+        "options": [
+          "BODY_SLAM",
+          "BULLY",
+          "SETUP_STRIKE",
+          "SKIP"
+        ],
+        "chosen": "BODY_SLAM",
+        "details": "Drafted: BODY_SLAM",
+        "thought": "בניית חפיסה: הוצעו [BODY_SLAM, BULLY, SETUP_STRIKE, SKIP]. בחרתי ב-'BODY_SLAM' לחיזוק הסינרגיה של החפיסה."
+      }
+    ],
+    "cards": [
+      "TAUNT",
+      "BREAKTHROUGH",
+      "BODY_SLAM"
+    ],
+    "hp_history": [
+      {
+        "floor": 1,
+        "hp": 80
+      },
+      {
+        "floor": 1,
+        "hp": 74
+      },
+      {
+        "floor": 1,
+        "hp": 68
+      },
+      {
+        "floor": 1,
+        "hp": 50
+      },
+      {
+        "floor": 1,
+        "hp": 56
+      },
+      {
+        "floor": 2,
+        "hp": 49
+      },
+      {
+        "floor": 2,
+        "hp": 41
+      },
+      {
+        "floor": 2,
+        "hp": 39
+      },
+      {
+        "floor": 2,
+        "hp": 31
+      },
+      {
+        "floor": 2,
+        "hp": 37
+      },
+      {
+        "floor": 3,
+        "hp": 36
+      },
+      {
+        "floor": 3,
+        "hp": 25
+      },
+      {
+        "floor": 3,
+        "hp": 17
+      },
+      {
+        "floor": 3,
+        "hp": 23
+      },
+      {
+        "floor": 4,
+        "hp": 16
+      },
+      {
+        "floor": 4,
+        "hp": 14
+      },
+      {
+        "floor": 4,
+        "hp": 4
+      },
+      {
+        "floor": 4,
+        "hp": 0
+      }
+    ],
+    "elo": 870.8,
+    "elo_change": 4.6,
+    "tier_badge": "L0: Baseline Policy"
+  },
+  {
+    "id": 40,
+    "timestamp": "2026-09-28T01:11:08.772944",
+    "agent_id": 7,
+    "character": "IRONCLAD",
+    "floor": 1,
+    "act": 1,
+    "hp_lost": 142,
+    "combats_won": 0,
+    "victory": 0,
+    "relics": [
+      "BURNING_BLOOD"
+    ],
+    "total_reward": -5.5,
+    "ascension": 0,
+    "path": [],
+    "choices": [],
+    "cards": [],
+    "hp_history": [],
+    "elo": 866.2,
+    "elo_change": -10.6,
+    "tier_badge": "L0: Baseline Policy"
+  },
+  {
+    "id": 39,
+    "timestamp": "2026-09-28T01:09:35.549102",
+    "agent_id": 1,
+    "character": "IRONCLAD",
+    "floor": 2,
+    "act": 1,
+    "hp_lost": 101,
+    "combats_won": 1,
+    "victory": 0,
+    "relics": [
+      "BURNING_BLOOD"
+    ],
+    "total_reward": -32.5,
+    "ascension": 0,
+    "path": [
+      {
+        "floor": 1,
+        "room": "combat",
+        "hp": 80
+      },
+      {
+        "floor": 1,
+        "room": "card_reward",
+        "hp": 7
+      },
+      {
+        "floor": 2,
+        "room": "combat",
+        "hp": 7
+      }
+    ],
+    "choices": [
+      {
+        "floor": 1,
+        "type": "card_reward",
+        "options": [
+          "INFERNAL_BLADE",
+          "SHRUG_IT_OFF",
+          "IRON_WAVE",
+          "SKIP"
+        ],
+        "chosen": "SHRUG_IT_OFF",
+        "details": "Drafted: SHRUG_IT_OFF",
+        "thought": "בניית חפיסה: הוצעו [INFERNAL_BLADE, SHRUG_IT_OFF, IRON_WAVE, SKIP]. בחרתי ב-'SHRUG_IT_OFF' לחיזוק הסינרגיה של החפיסה."
+      }
+    ],
+    "cards": [
+      "SHRUG_IT_OFF"
+    ],
+    "hp_history": [
+      {
+        "floor": 1,
+        "hp": 80
+      },
+      {
+        "floor": 1,
+        "hp": 73
+      },
+      {
+        "floor": 1,
+        "hp": 61
+      },
+      {
+        "floor": 1,
+        "hp": 59
+      },
+      {
+        "floor": 1,
+        "hp": 47
+      },
+      {
+        "floor": 1,
+        "hp": 45
+      },
+      {
+        "floor": 1,
+        "hp": 33
+      },
+      {
+        "floor": 1,
+        "hp": 29
+      },
+      {
+        "floor": 1,
+        "hp": 17
+      },
+      {
+        "floor": 1,
+        "hp": 9
+      },
+      {
+        "floor": 1,
+        "hp": 1
+      },
+      {
+        "floor": 1,
+        "hp": 7
+      },
+      {
+        "floor": 2,
+        "hp": 23
+      },
+      {
+        "floor": 2,
+        "hp": 16
+      },
+      {
+        "floor": 2,
+        "hp": 14
+      },
+      {
+        "floor": 2,
+        "hp": 6
+      },
+      {
+        "floor": 2,
+        "hp": 3
+      },
+      {
+        "floor": 2,
+        "hp": 1
+      },
+      {
+        "floor": 2,
+        "hp": 0
+      }
+    ],
+    "elo": 876.8,
+    "elo_change": -4.0,
+    "tier_badge": "L0: Baseline Policy"
+  },
+  {
+    "id": 38,
+    "timestamp": "2026-09-28T01:09:13.750301",
+    "agent_id": 6,
+    "character": "IRONCLAD",
+    "floor": 1,
+    "act": 1,
+    "hp_lost": 152,
+    "combats_won": 0,
+    "victory": 0,
+    "relics": [
+      "BURNING_BLOOD"
+    ],
+    "total_reward": -6.199999809265137,
+    "ascension": 0,
+    "path": [],
+    "choices": [],
+    "cards": [],
+    "hp_history": [],
+    "elo": 880.8,
+    "elo_change": -12.4,
+    "tier_badge": "L0: Baseline Policy"
+  },
+  {
+    "id": 37,
+    "timestamp": "2026-09-28T01:06:58.421113",
+    "agent_id": 2,
+    "character": "IRONCLAD",
+    "floor": 3,
+    "act": 1,
+    "hp_lost": 155,
+    "combats_won": 2,
+    "victory": 0,
+    "relics": [
+      "BURNING_BLOOD"
+    ],
+    "total_reward": -18.5,
+    "ascension": 0,
+    "path": [
+      {
+        "floor": 1,
+        "room": "combat",
+        "hp": 80
+      },
+      {
+        "floor": 1,
+        "room": "card_reward",
+        "hp": 55
+      },
+      {
+        "floor": 2,
+        "room": "combat",
+        "hp": 55
+      },
+      {
+        "floor": 2,
+        "room": "card_reward",
+        "hp": 21
+      },
+      {
+        "floor": 3,
+        "room": "combat",
+        "hp": 21
+      }
+    ],
+    "choices": [
+      {
+        "floor": 1,
+        "type": "card_reward",
+        "options": [
+          "SWORD_BOOMERANG",
+          "IRON_WAVE",
+          "INFLAME",
+          "SKIP"
+        ],
+        "chosen": "SWORD_BOOMERANG",
+        "details": "Drafted: SWORD_BOOMERANG",
+        "thought": "בניית חפיסה: הוצעו [SWORD_BOOMERANG, IRON_WAVE, INFLAME, SKIP]. בחרתי ב-'SWORD_BOOMERANG' לחיזוק הסינרגיה של החפיסה."
+      },
+      {
+        "floor": 2,
+        "type": "card_reward",
+        "options": [
+          "ARMAMENTS",
+          "TREMBLE",
+          "POMMEL_STRIKE",
+          "SKIP"
+        ],
+        "chosen": "ARMAMENTS",
+        "details": "Drafted: ARMAMENTS",
+        "thought": "בניית חפיסה: הוצעו [ARMAMENTS, TREMBLE, POMMEL_STRIKE, SKIP]. בחרתי ב-'ARMAMENTS' לחיזוק הסינרגיה של החפיסה."
+      }
+    ],
+    "cards": [
+      "SWORD_BOOMERANG",
+      "ARMAMENTS"
+    ],
+    "hp_history": [
+      {
+        "floor": 1,
+        "hp": 80
+      },
+      {
+        "floor": 1,
+        "hp": 76
+      },
+      {
+        "floor": 1,
+        "hp": 70
+      },
+      {
+        "floor": 1,
+        "hp": 57
+      },
+      {
+        "floor": 1,
+        "hp": 49
+      },
+      {
+        "floor": 1,
+        "hp": 55
+      },
+      {
+        "floor": 2,
+        "hp": 53
+      },
+      {
+        "floor": 2,
+        "hp": 43
+      },
+      {
+        "floor": 2,
+        "hp": 40
+      },
+      {
+        "floor": 2,
+        "hp": 29
+      },
+      {
+        "floor": 2,
+        "hp": 15
+      },
+      {
+        "floor": 2,
+        "hp": 21
+      },
+      {
+        "floor": 3,
+        "hp": 14
+      },
+      {
+        "floor": 3,
+        "hp": 1
+      },
+      {
+        "floor": 3,
+        "hp": 0
+      }
+    ],
+    "elo": 893.2,
+    "elo_change": -8.2,
+    "tier_badge": "L0: Baseline Policy"
+  },
+  {
+    "id": 36,
+    "timestamp": "2026-09-28T01:05:12.457067",
+    "agent_id": 4,
+    "character": "IRONCLAD",
+    "floor": 4,
+    "act": 1,
+    "hp_lost": 93,
+    "combats_won": 3,
+    "victory": 0,
+    "relics": [
+      "BURNING_BLOOD"
+    ],
+    "total_reward": -13.299999237060547,
+    "ascension": 0,
+    "path": [
+      {
+        "floor": 1,
+        "room": "combat",
+        "hp": 80
+      },
+      {
+        "floor": 1,
+        "room": "card_reward",
+        "hp": 48
+      },
+      {
+        "floor": 2,
+        "room": "combat",
+        "hp": 48
+      },
+      {
+        "floor": 2,
+        "room": "card_reward",
+        "hp": 21
+      },
+      {
+        "floor": 3,
+        "room": "combat",
+        "hp": 21
+      },
+      {
+        "floor": 3,
+        "room": "card_reward",
+        "hp": 14
+      },
+      {
+        "floor": 4,
+        "room": "combat",
+        "hp": 14
+      }
+    ],
+    "choices": [
+      {
+        "floor": 1,
+        "type": "card_reward",
+        "options": [
+          "BATTLE_TRANCE",
+          "BODY_SLAM",
+          "ARMAMENTS",
+          "SKIP"
+        ],
+        "chosen": "ARMAMENTS",
+        "details": "Drafted: ARMAMENTS",
+        "thought": "בניית חפיסה: הוצעו [BATTLE_TRANCE, BODY_SLAM, ARMAMENTS, SKIP]. בחרתי ב-'ARMAMENTS' לחיזוק הסינרגיה של החפיסה."
+      },
+      {
+        "floor": 2,
+        "type": "card_reward",
+        "options": [
+          "HEADBUTT",
+          "THUNDERCLAP",
+          "SETUP_STRIKE",
+          "SKIP"
+        ],
+        "chosen": "HEADBUTT",
+        "details": "Drafted: HEADBUTT",
+        "thought": "בניית חפיסה: הוצעו [HEADBUTT, THUNDERCLAP, SETUP_STRIKE, SKIP]. בחרתי ב-'HEADBUTT' לחיזוק הסינרגיה של החפיסה."
+      },
+      {
+        "floor": 3,
+        "type": "card_reward",
+        "options": [
+          "OFFERING",
+          "SETUP_STRIKE",
+          "HAVOC",
+          "SKIP"
+        ],
+        "chosen": "HAVOC",
+        "details": "Drafted: HAVOC",
+        "thought": "בניית חפיסה: הוצעו [OFFERING, SETUP_STRIKE, HAVOC, SKIP]. בחרתי ב-'HAVOC' לחיזוק הסינרגיה של החפיסה."
+      }
+    ],
+    "cards": [
+      "ARMAMENTS",
+      "HEADBUTT",
+      "HAVOC"
+    ],
+    "hp_history": [
+      {
+        "floor": 1,
+        "hp": 80
+      },
+      {
+        "floor": 1,
+        "hp": 74
+      },
+      {
+        "floor": 1,
+        "hp": 68
+      },
+      {
+        "floor": 1,
+        "hp": 55
+      },
+      {
+        "floor": 1,
+        "hp": 42
+      },
+      {
+        "floor": 1,
+        "hp": 48
+      },
+      {
+        "floor": 2,
+        "hp": 40
+      },
+      {
+        "floor": 2,
+        "hp": 27
+      },
+      {
+        "floor": 2,
+        "hp": 25
+      },
+      {
+        "floor": 2,
+        "hp": 17
+      },
+      {
+        "floor": 2,
+        "hp": 15
+      },
+      {
+        "floor": 2,
+        "hp": 21
+      },
+      {
+        "floor": 3,
+        "hp": 14
+      },
+      {
+        "floor": 3,
+        "hp": 8
+      },
+      {
+        "floor": 3,
+        "hp": 14
+      },
+      {
+        "floor": 4,
+        "hp": 5
+      },
+      {
+        "floor": 4,
+        "hp": 0
+      }
+    ],
+    "elo": 901.4,
+    "elo_change": 1.7,
+    "tier_badge": "L1: Act I Competence"
+  },
+  {
+    "id": 35,
+    "timestamp": "2026-09-28T01:04:42.916498",
+    "agent_id": 7,
+    "character": "IRONCLAD",
+    "floor": 1,
+    "act": 1,
+    "hp_lost": 73,
+    "combats_won": 0,
+    "victory": 0,
+    "relics": [
+      "BURNING_BLOOD"
+    ],
+    "total_reward": -1.2999999523162842,
+    "ascension": 0,
+    "path": [],
+    "choices": [],
+    "cards": [],
+    "hp_history": [],
+    "elo": 899.7,
+    "elo_change": -6.4,
+    "tier_badge": "L0: Baseline Policy"
+  },
+  {
+    "id": 34,
+    "timestamp": "2026-09-28T01:01:51.183806",
+    "agent_id": 1,
+    "character": "IRONCLAD",
+    "floor": 3,
+    "act": 1,
+    "hp_lost": 84,
+    "combats_won": 2,
+    "victory": 0,
+    "relics": [
+      "BURNING_BLOOD"
+    ],
+    "total_reward": -14.399999618530273,
+    "ascension": 0,
+    "path": [
+      {
+        "floor": 1,
+        "room": "combat",
+        "hp": 80
+      },
+      {
+        "floor": 1,
+        "room": "card_reward",
+        "hp": 64
+      },
+      {
+        "floor": 2,
+        "room": "combat",
+        "hp": 64
+      },
+      {
+        "floor": 2,
+        "room": "card_reward",
+        "hp": 8
+      },
+      {
+        "floor": 3,
+        "room": "combat",
+        "hp": 8
+      }
+    ],
+    "choices": [
+      {
+        "floor": 1,
+        "type": "card_reward",
+        "options": [
+          "SHRUG_IT_OFF",
+          "ANGER",
+          "TRUE_GRIT",
+          "SKIP"
+        ],
+        "chosen": "TRUE_GRIT",
+        "details": "Drafted: TRUE_GRIT",
+        "thought": "בניית חפיסה: הוצעו [SHRUG_IT_OFF, ANGER, TRUE_GRIT, SKIP]. בחרתי ב-'TRUE_GRIT' לחיזוק הסינרגיה של החפיסה."
+      },
+      {
+        "floor": 2,
+        "type": "card_reward",
+        "options": [
+          "ARMAMENTS",
+          "HAVOC",
+          "TRUE_GRIT",
+          "SKIP"
+        ],
+        "chosen": "SKIP",
+        "details": "Skipped Card Reward",
+        "thought": "דילוג מחושב: הוצעו [ARMAMENTS, HAVOC, TRUE_GRIT, SKIP]. אף קלף לא התאים לאסטרטגיה – דילוג לשמירה על חפיסה ממוקדת."
+      },
+      {
+        "floor": 2,
+        "type": "card_reward",
+        "options": [
+          "ARMAMENTS",
+          "HAVOC",
+          "TRUE_GRIT",
+          "SKIP"
+        ],
+        "chosen": "HAVOC",
+        "details": "Drafted: HAVOC",
+        "thought": "בניית חפיסה: הוצעו [ARMAMENTS, HAVOC, TRUE_GRIT, SKIP]. בחרתי ב-'HAVOC' לחיזוק הסינרגיה של החפיסה."
+      }
+    ],
+    "cards": [
+      "TRUE_GRIT",
+      "HAVOC"
+    ],
+    "hp_history": [
+      {
+        "floor": 1,
+        "hp": 80
+      },
+      {
+        "floor": 1,
+        "hp": 73
+      },
+      {
+        "floor": 1,
+        "hp": 72
+      },
+      {
+        "floor": 1,
+        "hp": 58
+      },
+      {
+        "floor": 1,
+        "hp": 64
+      },
+      {
+        "floor": 2,
+        "hp": 58
+      },
+      {
+        "floor": 2,
+        "hp": 50
+      },
+      {
+        "floor": 2,
+        "hp": 37
+      },
+      {
+        "floor": 2,
+        "hp": 22
+      },
+      {
+        "floor": 2,
+        "hp": 2
+      },
+      {
+        "floor": 2,
+        "hp": 8
+      },
+      {
+        "floor": 3,
+        "hp": 0
+      }
+    ],
+    "elo": 906.1,
+    "elo_change": -1.4,
+    "tier_badge": "L1: Act I Competence"
+  },
+  {
+    "id": 33,
+    "timestamp": "2026-09-28T01:01:51.174658",
+    "agent_id": 0,
+    "character": "IRONCLAD",
+    "floor": 4,
+    "act": 1,
+    "hp_lost": 86,
+    "combats_won": 2,
+    "victory": 0,
+    "relics": [
+      "BURNING_BLOOD"
+    ],
+    "total_reward": -13.600000381469727,
+    "ascension": 0,
+    "path": [
+      {
+        "floor": 1,
+        "room": "combat",
+        "hp": 80
+      },
+      {
+        "floor": 1,
+        "room": "card_reward",
+        "hp": 56
+      },
+      {
+        "floor": 2,
+        "room": "combat",
+        "hp": 56
+      },
+      {
+        "floor": 2,
+        "room": "card_reward",
+        "hp": 12
+      },
+      {
+        "floor": 3,
+        "room": "shop",
+        "hp": 12
+      },
+      {
+        "floor": 4,
+        "room": "combat",
+        "hp": 12
+      }
+    ],
+    "choices": [
+      {
+        "floor": 1,
+        "type": "card_reward",
+        "options": [
+          "TAUNT",
+          "IRON_WAVE",
+          "SETUP_STRIKE",
+          "SKIP"
+        ],
+        "chosen": "SETUP_STRIKE",
+        "details": "Drafted: SETUP_STRIKE",
+        "thought": "בניית חפיסה: הוצעו [TAUNT, IRON_WAVE, SETUP_STRIKE, SKIP]. בחרתי ב-'SETUP_STRIKE' לחיזוק הסינרגיה של החפיסה."
+      },
+      {
+        "floor": 2,
+        "type": "card_reward",
+        "options": [
+          "BATTLE_TRANCE",
+          "JUGGLING",
+          "TREMBLE",
+          "SKIP"
+        ],
+        "chosen": "SKIP",
+        "details": "Skipped Card Reward",
+        "thought": "דילוג מחושב: הוצעו [BATTLE_TRANCE, JUGGLING, TREMBLE, SKIP]. אף קלף לא התאים לאסטרטגיה – דילוג לשמירה על חפיסה ממוקדת."
+      },
+      {
+        "floor": 2,
+        "type": "card_reward",
+        "options": [
+          "BATTLE_TRANCE",
+          "JUGGLING",
+          "TREMBLE",
+          "SKIP"
+        ],
+        "chosen": "TREMBLE",
+        "details": "Drafted: TREMBLE",
+        "thought": "בניית חפיסה: הוצעו [BATTLE_TRANCE, JUGGLING, TREMBLE, SKIP]. בחרתי ב-'TREMBLE' לחיזוק הסינרגיה של החפיסה."
+      },
+      {
+        "floor": 3,
+        "type": "shop",
+        "chosen": "NMerchantPotion",
+        "details": "Shop Action: NMerchantPotion",
+        "thought": "רכישה בחנות: קניית 'NMerchantPotion' לשדרוג מיידי."
+      }
+    ],
+    "cards": [
+      "SETUP_STRIKE",
+      "TREMBLE"
+    ],
+    "hp_history": [
+      {
+        "floor": 1,
+        "hp": 80
+      },
+      {
+        "floor": 1,
+        "hp": 73
+      },
+      {
+        "floor": 1,
+        "hp": 67
+      },
+      {
+        "floor": 1,
+        "hp": 53
+      },
+      {
+        "floor": 1,
+        "hp": 50
+      },
+      {
+        "floor": 1,
+        "hp": 56
+      },
+      {
+        "floor": 2,
+        "hp": 54
+      },
+      {
+        "floor": 2,
+        "hp": 43
+      },
+      {
+        "floor": 2,
+        "hp": 29
+      },
+      {
+        "floor": 2,
+        "hp": 23
+      },
+      {
+        "floor": 2,
+        "hp": 12
+      },
+      {
+        "floor": 2,
+        "hp": 6
+      },
+      {
+        "floor": 2,
+        "hp": 12
+      },
+      {
+        "floor": 4,
+        "hp": 6
+      },
+      {
+        "floor": 4,
+        "hp": 0
+      }
+    ],
+    "elo": 907.5,
+    "elo_change": 0.7,
+    "tier_badge": "L1: Act I Competence"
+  },
+  {
+    "id": 32,
+    "timestamp": "2026-09-28T01:01:24.884019",
+    "agent_id": 6,
+    "character": "IRONCLAD",
+    "floor": 1,
+    "act": 1,
+    "hp_lost": 87,
+    "combats_won": 0,
+    "victory": 0,
+    "relics": [
+      "BURNING_BLOOD"
+    ],
+    "total_reward": -2.700000047683716,
+    "ascension": 0,
+    "path": [],
+    "choices": [],
+    "cards": [],
+    "hp_history": [],
+    "elo": 906.8,
+    "elo_change": -8.5,
+    "tier_badge": "L1: Act I Competence"
+  },
+  {
+    "id": 31,
+    "timestamp": "2026-09-28T00:59:53.444220",
+    "agent_id": 5,
+    "character": "IRONCLAD",
+    "floor": 3,
+    "act": 1,
+    "hp_lost": 84,
+    "combats_won": 2,
+    "victory": 0,
+    "relics": [
+      "BURNING_BLOOD"
+    ],
+    "total_reward": -14.399999618530273,
+    "ascension": 0,
+    "path": [
+      {
+        "floor": 1,
+        "room": "combat",
+        "hp": 80
+      },
+      {
+        "floor": 1,
+        "room": "card_reward",
+        "hp": 40
+      },
+      {
+        "floor": 2,
+        "room": "combat",
+        "hp": 40
+      },
+      {
+        "floor": 2,
+        "room": "card_reward",
+        "hp": 19
+      },
+      {
+        "floor": 3,
+        "room": "combat",
+        "hp": 19
+      }
+    ],
+    "choices": [
+      {
+        "floor": 1,
+        "type": "card_reward",
+        "options": [
+          "PERFECTED_STRIKE",
+          "ASHEN_STRIKE",
+          "POMMEL_STRIKE",
+          "SKIP"
+        ],
+        "chosen": "ASHEN_STRIKE",
+        "details": "Drafted: ASHEN_STRIKE",
+        "thought": "בניית חפיסה: הוצעו [PERFECTED_STRIKE, ASHEN_STRIKE, POMMEL_STRIKE, SKIP]. בחרתי ב-'ASHEN_STRIKE' לחיזוק הסינרגיה של החפיסה."
+      },
+      {
+        "floor": 2,
+        "type": "card_reward",
+        "options": [
+          "SHRUG_IT_OFF",
+          "IRON_WAVE",
+          "BARRICADE",
+          "SKIP"
+        ],
+        "chosen": "IRON_WAVE",
+        "details": "Drafted: IRON_WAVE",
+        "thought": "בניית חפיסה: הוצעו [SHRUG_IT_OFF, IRON_WAVE, BARRICADE, SKIP]. בחרתי ב-'IRON_WAVE' לחיזוק הסינרגיה של החפיסה."
+      }
+    ],
+    "cards": [
+      "ASHEN_STRIKE",
+      "IRON_WAVE"
+    ],
+    "hp_history": [
+      {
+        "floor": 1,
+        "hp": 80
+      },
+      {
+        "floor": 1,
+        "hp": 68
+      },
+      {
+        "floor": 1,
+        "hp": 67
+      },
+      {
+        "floor": 1,
+        "hp": 58
+      },
+      {
+        "floor": 1,
+        "hp": 50
+      },
+      {
+        "floor": 1,
+        "hp": 34
+      },
+      {
+        "floor": 1,
+        "hp": 40
+      },
+      {
+        "floor": 2,
+        "hp": 36
+      },
+      {
+        "floor": 2,
+        "hp": 30
+      },
+      {
+        "floor": 2,
+        "hp": 19
+      },
+      {
+        "floor": 2,
+        "hp": 13
+      },
+      {
+        "floor": 2,
+        "hp": 19
+      },
+      {
+        "floor": 3,
+        "hp": 8
+      },
+      {
+        "floor": 3,
+        "hp": 0
+      }
+    ],
+    "elo": 915.3,
+    "elo_change": -2.3,
+    "tier_badge": "L1: Act I Competence"
+  },
+  {
+    "id": 30,
+    "timestamp": "2026-09-28T00:59:15.567566",
+    "agent_id": 3,
+    "character": "IRONCLAD",
+    "floor": 1,
+    "act": 1,
+    "hp_lost": 45,
+    "combats_won": 0,
+    "victory": 0,
+    "relics": [
+      "BURNING_BLOOD"
+    ],
+    "total_reward": -0.4999999403953552,
+    "ascension": 0,
+    "path": [],
+    "choices": [],
+    "cards": [],
+    "hp_history": [],
+    "elo": 917.6,
+    "elo_change": -5.0,
+    "tier_badge": "L1: Act I Competence"
+  },
+  {
+    "id": 29,
+    "timestamp": "2026-09-28T00:59:15.553172",
+    "agent_id": 2,
+    "character": "IRONCLAD",
+    "floor": 1,
+    "act": 1,
+    "hp_lost": 64,
+    "combats_won": 0,
+    "victory": 0,
+    "relics": [
+      "BURNING_BLOOD"
+    ],
+    "total_reward": -1.399999976158142,
+    "ascension": 0,
+    "path": [],
+    "choices": [],
+    "cards": [],
+    "hp_history": [],
+    "elo": 922.6,
+    "elo_change": -7.5,
+    "tier_badge": "L1: Act I Competence"
+  },
+  {
+    "id": 28,
+    "timestamp": "2026-09-28T00:31:40.220319",
+    "agent_id": 0,
+    "character": "IRONCLAD",
+    "floor": 3,
+    "act": 1,
+    "hp_lost": 72,
+    "combats_won": 2,
+    "victory": 0,
+    "relics": [
+      "BURNING_BLOOD"
+    ],
+    "total_reward": -31.799999237060547,
+    "ascension": 0,
+    "path": [
+      {
+        "floor": 1,
+        "room": "combat",
+        "hp": 80
+      },
+      {
+        "floor": 1,
+        "room": "card_reward",
+        "hp": 71
+      },
+      {
+        "floor": 2,
+        "room": "combat",
+        "hp": 71
+      },
+      {
+        "floor": 2,
+        "room": "card_reward",
+        "hp": 58
+      },
+      {
+        "floor": 3,
+        "room": "combat",
+        "hp": 58
+      }
+    ],
+    "choices": [
+      {
+        "floor": 1,
+        "type": "card_reward",
+        "options": [
+          "BULLY",
+          "PILLAGE",
+          "BREAKTHROUGH",
+          "SKIP"
+        ],
+        "chosen": "SKIP",
+        "details": "Skipped Card Reward",
+        "thought": "דילוג מחושב: הוצעו [BULLY, PILLAGE, BREAKTHROUGH, SKIP]. אף קלף לא התאים לאסטרטגיה – דילוג לשמירה על חפיסה ממוקדת."
+      },
+      {
+        "floor": 1,
+        "type": "card_reward",
+        "options": [
+          "BULLY",
+          "PILLAGE",
+          "BREAKTHROUGH",
+          "SKIP"
+        ],
+        "chosen": "BULLY",
+        "details": "Drafted: BULLY",
+        "thought": "בניית חפיסה: הוצעו [BULLY, PILLAGE, BREAKTHROUGH, SKIP]. בחרתי ב-'BULLY' לחיזוק הסינרגיה של החפיסה."
+      },
+      {
+        "floor": 2,
+        "type": "card_reward",
+        "options": [
+          "HAVOC",
+          "ASHEN_STRIKE",
+          "COLOSSUS",
+          "SKIP"
+        ],
+        "chosen": "COLOSSUS",
+        "details": "Drafted: COLOSSUS",
+        "thought": "בניית חפיסה: הוצעו [HAVOC, ASHEN_STRIKE, COLOSSUS, SKIP]. בחרתי ב-'COLOSSUS' לחיזוק הסינרגיה של החפיסה."
+      }
+    ],
+    "cards": [
+      "BULLY",
+      "COLOSSUS"
+    ],
+    "hp_history": [
+      {
+        "floor": 1,
+        "hp": 80
+      },
+      {
+        "floor": 1,
+        "hp": 78
+      },
+      {
+        "floor": 1,
+        "hp": 75
+      },
+      {
+        "floor": 1,
+        "hp": 73
+      },
+      {
+        "floor": 1,
+        "hp": 65
+      },
+      {
+        "floor": 1,
+        "hp": 71
+      },
+      {
+        "floor": 2,
+        "hp": 60
+      },
+      {
+        "floor": 2,
+        "hp": 52
+      },
+      {
+        "floor": 2,
+        "hp": 58
+      },
+      {
+        "floor": 3,
+        "hp": 47
+      },
+      {
+        "floor": 3,
+        "hp": 46
+      },
+      {
+        "floor": 3,
+        "hp": 33
+      },
+      {
+        "floor": 3,
+        "hp": 20
+      },
+      {
+        "floor": 3,
+        "hp": 0
+      }
+    ],
+    "elo": 930.1,
+    "elo_change": -4.7,
+    "tier_badge": "L1: Act I Competence"
+  },
+  {
+    "id": 27,
+    "timestamp": "2026-09-28T00:30:57.871224",
+    "agent_id": 2,
+    "character": "IRONCLAD",
+    "floor": 4,
+    "act": 1,
+    "hp_lost": 80,
+    "combats_won": 3,
+    "victory": 0,
+    "relics": [
+      "BURNING_BLOOD"
+    ],
+    "total_reward": -32.099998474121094,
+    "ascension": 0,
+    "path": [
+      {
+        "floor": 1,
+        "room": "combat",
+        "hp": 80
+      },
+      {
+        "floor": 1,
+        "room": "card_reward",
+        "hp": 53
+      },
+      {
+        "floor": 2,
+        "room": "combat",
+        "hp": 53
+      },
+      {
+        "floor": 2,
+        "room": "card_reward",
+        "hp": 21
+      },
+      {
+        "floor": 3,
+        "room": "combat",
+        "hp": 21
+      },
+      {
+        "floor": 3,
+        "room": "card_reward",
+        "hp": 18
+      },
+      {
+        "floor": 4,
+        "room": "combat",
+        "hp": 18
+      }
+    ],
+    "choices": [
+      {
+        "floor": 1,
+        "type": "card_reward",
+        "options": [
+          "HAVOC",
+          "HEMOKINESIS",
+          "PERFECTED_STRIKE",
+          "SKIP"
+        ],
+        "chosen": "HEMOKINESIS",
+        "details": "Drafted: HEMOKINESIS",
+        "thought": "בניית חפיסה: הוצעו [HAVOC, HEMOKINESIS, PERFECTED_STRIKE, SKIP]. בחרתי ב-'HEMOKINESIS' לחיזוק הסינרגיה של החפיסה."
+      },
+      {
+        "floor": 2,
+        "type": "card_reward",
+        "options": [
+          "STOMP",
+          "SPITE",
+          "BODY_SLAM",
+          "SKIP"
+        ],
+        "chosen": "SPITE",
+        "details": "Drafted: SPITE",
+        "thought": "בניית חפיסה: הוצעו [STOMP, SPITE, BODY_SLAM, SKIP]. בחרתי ב-'SPITE' לחיזוק הסינרגיה של החפיסה."
+      },
+      {
+        "floor": 3,
+        "type": "card_reward",
+        "options": [
+          "FLAME_BARRIER",
+          "BODY_SLAM",
+          "ANGER",
+          "SKIP"
+        ],
+        "chosen": "FLAME_BARRIER",
+        "details": "Drafted: FLAME_BARRIER",
+        "thought": "בניית חפיסה: הוצעו [FLAME_BARRIER, BODY_SLAM, ANGER, SKIP]. בחרתי ב-'FLAME_BARRIER' לחיזוק הסינרגיה של החפיסה."
+      }
+    ],
+    "cards": [
+      "HEMOKINESIS",
+      "SPITE",
+      "FLAME_BARRIER"
+    ],
+    "hp_history": [
+      {
+        "floor": 1,
+        "hp": 80
+      },
+      {
+        "floor": 1,
+        "hp": 78
+      },
+      {
+        "floor": 1,
+        "hp": 72
+      },
+      {
+        "floor": 1,
+        "hp": 68
+      },
+      {
+        "floor": 1,
+        "hp": 52
+      },
+      {
+        "floor": 1,
+        "hp": 47
+      },
+      {
+        "floor": 1,
+        "hp": 53
+      },
+      {
+        "floor": 2,
+        "hp": 51
+      },
+      {
+        "floor": 2,
+        "hp": 47
+      },
+      {
+        "floor": 2,
+        "hp": 45
+      },
+      {
+        "floor": 2,
+        "hp": 44
+      },
+      {
+        "floor": 2,
+        "hp": 33
+      },
+      {
+        "floor": 2,
+        "hp": 15
+      },
+      {
+        "floor": 2,
+        "hp": 21
+      },
+      {
+        "floor": 3,
+        "hp": 19
+      },
+      {
+        "floor": 3,
+        "hp": 12
+      },
+      {
+        "floor": 3,
+        "hp": 18
+      },
+      {
+        "floor": 4,
+        "hp": 0
+      }
+    ],
+    "elo": 934.8,
+    "elo_change": -3.7,
+    "tier_badge": "L1: Act I Competence"
+  },
+  {
+    "id": 26,
+    "timestamp": "2026-09-28T00:30:08.931016",
+    "agent_id": 6,
+    "character": "IRONCLAD",
+    "floor": 1,
+    "act": 1,
+    "hp_lost": 63,
+    "combats_won": 0,
+    "victory": 0,
+    "relics": [
+      "BURNING_BLOOD"
+    ],
+    "total_reward": -39.20000076293945,
+    "ascension": 0,
+    "path": [],
+    "choices": [],
+    "cards": [],
+    "hp_history": [],
+    "elo": 938.5,
+    "elo_change": -8.8,
+    "tier_badge": "L1: Act I Competence"
+  },
+  {
+    "id": 25,
+    "timestamp": "2026-09-28T00:28:28.722911",
+    "agent_id": 3,
+    "character": "IRONCLAD",
+    "floor": 2,
+    "act": 1,
+    "hp_lost": 115,
+    "combats_won": 1,
+    "victory": 0,
+    "relics": [
+      "BURNING_BLOOD"
+    ],
+    "total_reward": -18.500001907348633,
+    "ascension": 0,
+    "path": [
+      {
+        "floor": 1,
+        "room": "combat",
+        "hp": 80
+      },
+      {
+        "floor": 1,
+        "room": "card_reward",
+        "hp": 41
+      },
+      {
+        "floor": 2,
+        "room": "combat",
+        "hp": 41
+      }
+    ],
+    "choices": [
+      {
+        "floor": 1,
+        "type": "card_reward",
+        "options": [
+          "WHIRLWIND",
+          "TREMBLE",
+          "TAUNT",
+          "SKIP"
+        ],
+        "chosen": "WHIRLWIND",
+        "details": "Drafted: WHIRLWIND",
+        "thought": "בניית חפיסה: הוצעו [WHIRLWIND, TREMBLE, TAUNT, SKIP]. בחרתי ב-'WHIRLWIND' לחיזוק הסינרגיה של החפיסה."
+      }
+    ],
+    "cards": [
+      "WHIRLWIND"
+    ],
+    "hp_history": [
+      {
+        "floor": 1,
+        "hp": 80
+      },
+      {
+        "floor": 1,
+        "hp": 68
+      },
+      {
+        "floor": 1,
+        "hp": 59
+      },
+      {
+        "floor": 1,
+        "hp": 51
+      },
+      {
+        "floor": 1,
+        "hp": 40
+      },
+      {
+        "floor": 1,
+        "hp": 35
+      },
+      {
+        "floor": 1,
+        "hp": 41
+      },
+      {
+        "floor": 2,
+        "hp": 37
+      },
+      {
+        "floor": 2,
+        "hp": 26
+      },
+      {
+        "floor": 2,
+        "hp": 15
+      },
+      {
+        "floor": 2,
+        "hp": 2
+      },
+      {
+        "floor": 2,
+        "hp": 0
+      }
+    ],
+    "elo": 947.3,
+    "elo_change": -12.4,
+    "tier_badge": "L1: Act I Competence"
+  },
+  {
+    "id": 24,
+    "timestamp": "2026-09-28T00:27:29.947653",
+    "agent_id": 5,
+    "character": "IRONCLAD",
+    "floor": 4,
+    "act": 1,
+    "hp_lost": 90,
+    "combats_won": 3,
+    "victory": 0,
+    "relics": [
+      "BURNING_BLOOD"
+    ],
+    "total_reward": -16.0,
+    "ascension": 0,
+    "path": [
+      {
+        "floor": 1,
+        "room": "combat",
+        "hp": 80
+      },
+      {
+        "floor": 1,
+        "room": "card_reward",
+        "hp": 68
+      },
+      {
+        "floor": 2,
+        "room": "combat",
+        "hp": 68
+      },
+      {
+        "floor": 2,
+        "room": "card_reward",
+        "hp": 45
+      },
+      {
+        "floor": 3,
+        "room": "combat",
+        "hp": 45
+      },
+      {
+        "floor": 3,
+        "room": "card_reward",
+        "hp": 42
+      },
+      {
+        "floor": 4,
+        "room": "combat",
+        "hp": 42
+      }
+    ],
+    "choices": [
+      {
+        "floor": 1,
+        "type": "card_reward",
+        "options": [
+          "BODY_SLAM",
+          "FIGHT_ME",
+          "TRUE_GRIT",
+          "SKIP"
+        ],
+        "chosen": "BODY_SLAM",
+        "details": "Drafted: BODY_SLAM",
+        "thought": "בניית חפיסה: הוצעו [BODY_SLAM, FIGHT_ME, TRUE_GRIT, SKIP]. בחרתי ב-'BODY_SLAM' לחיזוק הסינרגיה של החפיסה."
+      },
+      {
+        "floor": 2,
+        "type": "card_reward",
+        "options": [
+          "COLOSSUS",
+          "UNRELENTING",
+          "EVIL_EYE",
+          "SKIP"
+        ],
+        "chosen": "EVIL_EYE",
+        "details": "Drafted: EVIL_EYE",
+        "thought": "בניית חפיסה: הוצעו [COLOSSUS, UNRELENTING, EVIL_EYE, SKIP]. בחרתי ב-'EVIL_EYE' לחיזוק הסינרגיה של החפיסה."
+      },
+      {
+        "floor": 3,
+        "type": "card_reward",
+        "options": [
+          "SHRUG_IT_OFF",
+          "BATTLE_TRANCE",
+          "BLUDGEON",
+          "SKIP"
+        ],
+        "chosen": "BLUDGEON",
+        "details": "Drafted: BLUDGEON",
+        "thought": "בניית חפיסה: הוצעו [SHRUG_IT_OFF, BATTLE_TRANCE, BLUDGEON, SKIP]. בחרתי ב-'BLUDGEON' לחיזוק הסינרגיה של החפיסה."
+      }
+    ],
+    "cards": [
+      "BODY_SLAM",
+      "EVIL_EYE",
+      "BLUDGEON"
+    ],
+    "hp_history": [
+      {
+        "floor": 1,
+        "hp": 80
+      },
+      {
+        "floor": 1,
+        "hp": 68
+      },
+      {
+        "floor": 1,
+        "hp": 62
+      },
+      {
+        "floor": 1,
+        "hp": 68
+      },
+      {
+        "floor": 2,
+        "hp": 61
+      },
+      {
+        "floor": 2,
+        "hp": 49
+      },
+      {
+        "floor": 2,
+        "hp": 45
+      },
+      {
+        "floor": 2,
+        "hp": 42
+      },
+      {
+        "floor": 2,
+        "hp": 39
+      },
+      {
+        "floor": 2,
+        "hp": 45
+      },
+      {
+        "floor": 3,
+        "hp": 39
+      },
+      {
+        "floor": 3,
+        "hp": 36
+      },
+      {
+        "floor": 3,
+        "hp": 42
+      },
+      {
+        "floor": 4,
+        "hp": 32
+      },
+      {
+        "floor": 4,
+        "hp": 8
+      },
+      {
+        "floor": 4,
+        "hp": 0
+      }
+    ],
+    "elo": 959.7,
+    "elo_change": -7.2,
+    "tier_badge": "L1: Act I Competence"
+  },
+  {
+    "id": 23,
+    "timestamp": "2026-09-28T00:26:59.464384",
+    "agent_id": 6,
+    "character": "IRONCLAD",
+    "floor": 2,
+    "act": 1,
+    "hp_lost": 70,
+    "combats_won": 1,
+    "victory": 0,
+    "relics": [
+      "BURNING_BLOOD"
+    ],
+    "total_reward": -32.900001525878906,
+    "ascension": 0,
+    "path": [
+      {
+        "floor": 1,
+        "room": "combat",
+        "hp": 80
+      },
+      {
+        "floor": 1,
+        "room": "card_reward",
+        "hp": 56
+      },
+      {
+        "floor": 2,
+        "room": "combat",
+        "hp": 56
+      }
+    ],
+    "choices": [
+      {
+        "floor": 1,
+        "type": "card_reward",
+        "options": [
+          "PERFECTED_STRIKE",
+          "EVIL_EYE",
+          "BLOODLETTING",
+          "SKIP"
+        ],
+        "chosen": "BLOODLETTING",
+        "details": "Drafted: BLOODLETTING",
+        "thought": "בניית חפיסה: הוצעו [PERFECTED_STRIKE, EVIL_EYE, BLOODLETTING, SKIP]. בחרתי ב-'BLOODLETTING' לחיזוק הסינרגיה של החפיסה."
+      }
+    ],
+    "cards": [
+      "BLOODLETTING"
+    ],
+    "hp_history": [
+      {
+        "floor": 1,
+        "hp": 80
+      },
+      {
+        "floor": 1,
+        "hp": 74
+      },
+      {
+        "floor": 1,
+        "hp": 63
+      },
+      {
+        "floor": 1,
+        "hp": 50
+      },
+      {
+        "floor": 1,
+        "hp": 56
+      },
+      {
+        "floor": 2,
+        "hp": 44
+      },
+      {
+        "floor": 2,
+        "hp": 38
+      },
+      {
+        "floor": 2,
+        "hp": 24
+      },
+      {
+        "floor": 2,
+        "hp": 16
+      },
+      {
+        "floor": 2,
+        "hp": 0
+      }
+    ],
+    "elo": 966.9,
+    "elo_change": -9.9,
+    "tier_badge": "L1: Act I Competence"
+  },
+  {
+    "id": 22,
+    "timestamp": "2026-09-28T00:26:29.499218",
+    "agent_id": 4,
+    "character": "IRONCLAD",
+    "floor": 2,
+    "act": 1,
+    "hp_lost": 68,
+    "combats_won": 1,
+    "victory": 0,
+    "relics": [
+      "BURNING_BLOOD"
+    ],
+    "total_reward": -15.800000190734863,
+    "ascension": 0,
+    "path": [
+      {
+        "floor": 1,
+        "room": "combat",
+        "hp": 80
+      },
+      {
+        "floor": 1,
+        "room": "card_reward",
+        "hp": 68
+      },
+      {
+        "floor": 2,
+        "room": "combat",
+        "hp": 68
+      }
+    ],
+    "choices": [
+      {
+        "floor": 1,
+        "type": "card_reward",
+        "options": [
+          "IRON_WAVE",
+          "SHRUG_IT_OFF",
+          "UNRELENTING",
+          "SKIP"
+        ],
+        "chosen": "SHRUG_IT_OFF",
+        "details": "Drafted: SHRUG_IT_OFF",
+        "thought": "בניית חפיסה: הוצעו [IRON_WAVE, SHRUG_IT_OFF, UNRELENTING, SKIP]. בחרתי ב-'SHRUG_IT_OFF' לחיזוק הסינרגיה של החפיסה."
+      }
+    ],
+    "cards": [
+      "SHRUG_IT_OFF"
+    ],
+    "hp_history": [
+      {
+        "floor": 1,
+        "hp": 80
+      },
+      {
+        "floor": 1,
+        "hp": 79
+      },
+      {
+        "floor": 1,
+        "hp": 76
+      },
+      {
+        "floor": 1,
+        "hp": 73
+      },
+      {
+        "floor": 1,
+        "hp": 65
+      },
+      {
+        "floor": 1,
+        "hp": 62
+      },
+      {
+        "floor": 1,
+        "hp": 68
+      },
+      {
+        "floor": 2,
+        "hp": 65
+      },
+      {
+        "floor": 2,
+        "hp": 64
+      },
+      {
+        "floor": 2,
+        "hp": 46
+      },
+      {
+        "floor": 2,
+        "hp": 38
+      },
+      {
+        "floor": 2,
+        "hp": 18
+      },
+      {
+        "floor": 2,
+        "hp": 0
+      }
+    ],
+    "elo": 976.8,
+    "elo_change": -10.5,
+    "tier_badge": "L1: Act I Competence"
+  },
+  {
+    "id": 21,
+    "timestamp": "2026-09-28T00:26:17.870307",
+    "agent_id": 1,
+    "character": "IRONCLAD",
+    "floor": 4,
+    "act": 1,
+    "hp_lost": 83,
+    "combats_won": 3,
+    "victory": 0,
+    "relics": [
+      "BURNING_BLOOD"
+    ],
+    "total_reward": -15.300000190734863,
+    "ascension": 0,
+    "path": [
+      {
+        "floor": 1,
+        "room": "combat",
+        "hp": 80
+      },
+      {
+        "floor": 1,
+        "room": "card_reward",
+        "hp": 64
+      },
+      {
+        "floor": 2,
+        "room": "combat",
+        "hp": 64
+      },
+      {
+        "floor": 2,
+        "room": "card_reward",
+        "hp": 44
+      },
+      {
+        "floor": 3,
+        "room": "combat",
+        "hp": 44
+      },
+      {
+        "floor": 3,
+        "room": "card_reward",
+        "hp": 15
+      },
+      {
+        "floor": 4,
+        "room": "combat",
+        "hp": 15
+      }
+    ],
+    "choices": [
+      {
+        "floor": 1,
+        "type": "card_reward",
+        "options": [
+          "VICIOUS",
+          "BREAKTHROUGH",
+          "SHRUG_IT_OFF",
+          "SKIP"
+        ],
+        "chosen": "SHRUG_IT_OFF",
+        "details": "Drafted: SHRUG_IT_OFF",
+        "thought": "בניית חפיסה: הוצעו [VICIOUS, BREAKTHROUGH, SHRUG_IT_OFF, SKIP]. בחרתי ב-'SHRUG_IT_OFF' לחיזוק הסינרגיה של החפיסה."
+      },
+      {
+        "floor": 2,
+        "type": "card_reward",
+        "options": [
+          "TWIN_STRIKE",
+          "HEADBUTT",
+          "INFLAME",
+          "SKIP"
+        ],
+        "chosen": "INFLAME",
+        "details": "Drafted: INFLAME",
+        "thought": "בניית חפיסה: הוצעו [TWIN_STRIKE, HEADBUTT, INFLAME, SKIP]. בחרתי ב-'INFLAME' לחיזוק הסינרגיה של החפיסה."
+      },
+      {
+        "floor": 3,
+        "type": "card_reward",
+        "options": [
+          "BREAKTHROUGH",
+          "EVIL_EYE",
+          "ANGER",
+          "SKIP"
+        ],
+        "chosen": "EVIL_EYE",
+        "details": "Drafted: EVIL_EYE",
+        "thought": "בניית חפיסה: הוצעו [BREAKTHROUGH, EVIL_EYE, ANGER, SKIP]. בחרתי ב-'EVIL_EYE' לחיזוק הסינרגיה של החפיסה."
+      }
+    ],
+    "cards": [
+      "SHRUG_IT_OFF",
+      "INFLAME",
+      "EVIL_EYE"
+    ],
+    "hp_history": [
+      {
+        "floor": 1,
+        "hp": 80
+      },
+      {
+        "floor": 1,
+        "hp": 68
+      },
+      {
+        "floor": 1,
+        "hp": 67
+      },
+      {
+        "floor": 1,
+        "hp": 58
+      },
+      {
+        "floor": 1,
+        "hp": 64
+      },
+      {
+        "floor": 2,
+        "hp": 60
+      },
+      {
+        "floor": 2,
+        "hp": 50
+      },
+      {
+        "floor": 2,
+        "hp": 46
+      },
+      {
+        "floor": 2,
+        "hp": 42
+      },
+      {
+        "floor": 2,
+        "hp": 38
+      },
+      {
+        "floor": 2,
+        "hp": 44
+      },
+      {
+        "floor": 3,
+        "hp": 33
+      },
+      {
+        "floor": 3,
+        "hp": 22
+      },
+      {
+        "floor": 3,
+        "hp": 9
+      },
+      {
+        "floor": 3,
+        "hp": 15
+      },
+      {
+        "floor": 4,
+        "hp": 0
+      }
+    ],
+    "elo": 987.3,
+    "elo_change": -8.9,
+    "tier_badge": "L1: Act I Competence"
+  },
+  {
+    "id": 20,
+    "timestamp": "2026-09-28T00:25:28.695556",
+    "agent_id": 7,
+    "character": "IRONCLAD",
+    "floor": 2,
+    "act": 1,
+    "hp_lost": 78,
+    "combats_won": 1,
+    "victory": 0,
+    "relics": [
+      "BURNING_BLOOD"
+    ],
+    "total_reward": -16.799999237060547,
+    "ascension": 0,
+    "path": [
+      {
+        "floor": 1,
+        "room": "combat",
+        "hp": 80
+      },
+      {
+        "floor": 1,
+        "room": "card_reward",
+        "hp": 63
+      },
+      {
+        "floor": 2,
+        "room": "combat",
+        "hp": 63
+      }
+    ],
+    "choices": [
+      {
+        "floor": 1,
+        "type": "card_reward",
+        "options": [
+          "FIGHT_ME",
+          "TAUNT",
+          "POMMEL_STRIKE",
+          "SKIP"
+        ],
+        "chosen": "TAUNT",
+        "details": "Drafted: TAUNT",
+        "thought": "בניית חפיסה: הוצעו [FIGHT_ME, TAUNT, POMMEL_STRIKE, SKIP]. בחרתי ב-'TAUNT' לחיזוק הסינרגיה של החפיסה."
+      }
+    ],
+    "cards": [
+      "TAUNT"
+    ],
+    "hp_history": [
+      {
+        "floor": 1,
+        "hp": 80
+      },
+      {
+        "floor": 1,
+        "hp": 74
+      },
+      {
+        "floor": 1,
+        "hp": 63
+      },
+      {
+        "floor": 1,
+        "hp": 60
+      },
+      {
+        "floor": 1,
+        "hp": 57
+      },
+      {
+        "floor": 1,
+        "hp": 63
+      },
+      {
+        "floor": 2,
+        "hp": 56
+      },
+      {
+        "floor": 2,
+        "hp": 43
+      },
+      {
+        "floor": 2,
+        "hp": 41
+      },
+      {
+        "floor": 2,
+        "hp": 28
+      },
+      {
+        "floor": 2,
+        "hp": 21
+      },
+      {
+        "floor": 2,
+        "hp": 8
+      },
+      {
+        "floor": 2,
+        "hp": 0
+      }
+    ],
+    "elo": 996.2,
+    "elo_change": -12.7,
+    "tier_badge": "L1: Act I Competence"
+  },
+  {
+    "id": 19,
+    "timestamp": "2026-09-28T00:24:34.406862",
+    "agent_id": 2,
+    "character": "IRONCLAD",
+    "floor": 1,
+    "act": 1,
+    "hp_lost": 71,
+    "combats_won": 0,
+    "victory": 0,
+    "relics": [
+      "BURNING_BLOOD"
+    ],
+    "total_reward": -17.100000381469727,
+    "ascension": 0,
+    "path": [
+      {
+        "floor": 1,
+        "room": "combat",
+        "hp": 80
+      }
+    ],
+    "choices": [],
+    "cards": [],
+    "hp_history": [
+      {
+        "floor": 1,
+        "hp": 80
+      },
+      {
+        "floor": 1,
+        "hp": 66
+      },
+      {
+        "floor": 1,
+        "hp": 55
+      },
+      {
+        "floor": 1,
+        "hp": 52
+      },
+      {
+        "floor": 1,
+        "hp": 46
+      },
+      {
+        "floor": 1,
+        "hp": 35
+      },
+      {
+        "floor": 1,
+        "hp": 32
+      },
+      {
+        "floor": 1,
+        "hp": 26
+      },
+      {
+        "floor": 1,
+        "hp": 15
+      },
+      {
+        "floor": 1,
+        "hp": 9
+      },
+      {
+        "floor": 1,
+        "hp": 0
+      }
+    ],
+    "elo": 1008.9,
+    "elo_change": -14.4,
+    "tier_badge": "L1: Act I Competence"
+  },
+  {
+    "id": 18,
+    "timestamp": "2026-09-28T00:24:34.390286",
+    "agent_id": 0,
+    "character": "IRONCLAD",
+    "floor": 2,
+    "act": 1,
+    "hp_lost": 76,
+    "combats_won": 1,
+    "victory": 0,
+    "relics": [
+      "BURNING_BLOOD"
+    ],
+    "total_reward": -16.599998474121094,
+    "ascension": 0,
+    "path": [
+      {
+        "floor": 1,
+        "room": "combat",
+        "hp": 80
+      },
+      {
+        "floor": 1,
+        "room": "card_reward",
+        "hp": 32
+      },
+      {
+        "floor": 2,
+        "room": "combat",
+        "hp": 32
+      }
+    ],
+    "choices": [
+      {
+        "floor": 1,
+        "type": "card_reward",
+        "options": [
+          "BODY_SLAM",
+          "SHRUG_IT_OFF",
+          "BULLY",
+          "SKIP"
+        ],
+        "chosen": "SKIP",
+        "details": "Skipped Card Reward",
+        "thought": "דילוג מחושב: הוצעו [BODY_SLAM, SHRUG_IT_OFF, BULLY, SKIP]. אף קלף לא התאים לאסטרטגיה – דילוג לשמירה על חפיסה ממוקדת."
+      },
+      {
+        "floor": 1,
+        "type": "card_reward",
+        "options": [
+          "BODY_SLAM",
+          "SHRUG_IT_OFF",
+          "BULLY",
+          "SKIP"
+        ],
+        "chosen": "SHRUG_IT_OFF",
+        "details": "Drafted: SHRUG_IT_OFF",
+        "thought": "בניית חפיסה: הוצעו [BODY_SLAM, SHRUG_IT_OFF, BULLY, SKIP]. בחרתי ב-'SHRUG_IT_OFF' לחיזוק הסינרגיה של החפיסה."
+      }
+    ],
+    "cards": [
+      "SHRUG_IT_OFF"
+    ],
+    "hp_history": [
+      {
+        "floor": 1,
+        "hp": 80
+      },
+      {
+        "floor": 1,
+        "hp": 73
+      },
+      {
+        "floor": 1,
+        "hp": 72
+      },
+      {
+        "floor": 1,
+        "hp": 58
+      },
+      {
+        "floor": 1,
+        "hp": 55
+      },
+      {
+        "floor": 1,
+        "hp": 44
+      },
+      {
+        "floor": 1,
+        "hp": 34
+      },
+      {
+        "floor": 1,
+        "hp": 26
+      },
+      {
+        "floor": 1,
+        "hp": 32
+      },
+      {
+        "floor": 2,
+        "hp": 28
+      },
+      {
+        "floor": 2,
+        "hp": 10
+      },
+      {
+        "floor": 2,
+        "hp": 0
+      }
+    ],
+    "elo": 1023.3,
+    "elo_change": -14.2,
+    "tier_badge": "L1: Act I Competence"
+  },
+  {
+    "id": 17,
+    "timestamp": "2026-09-28T00:24:16.143256",
+    "agent_id": 6,
+    "character": "IRONCLAD",
+    "floor": 2,
+    "act": 1,
+    "hp_lost": 79,
+    "combats_won": 1,
+    "victory": 0,
+    "relics": [
+      "BURNING_BLOOD"
+    ],
+    "total_reward": -16.900001525878906,
+    "ascension": 0,
+    "path": [
+      {
+        "floor": 1,
+        "room": "combat",
+        "hp": 80
+      },
+      {
+        "floor": 1,
+        "room": "card_reward",
+        "hp": 37
+      },
+      {
+        "floor": 2,
+        "room": "combat",
+        "hp": 37
+      }
+    ],
+    "choices": [
+      {
+        "floor": 1,
+        "type": "card_reward",
+        "options": [
+          "RUPTURE",
+          "TWIN_STRIKE",
+          "PERFECTED_STRIKE",
+          "SKIP"
+        ],
+        "chosen": "RUPTURE",
+        "details": "Drafted: RUPTURE",
+        "thought": "בניית חפיסה: הוצעו [RUPTURE, TWIN_STRIKE, PERFECTED_STRIKE, SKIP]. בחרתי ב-'RUPTURE' לחיזוק הסינרגיה של החפיסה."
+      }
+    ],
+    "cards": [
+      "RUPTURE"
+    ],
+    "hp_history": [
+      {
+        "floor": 1,
+        "hp": 80
+      },
+      {
+        "floor": 1,
+        "hp": 78
+      },
+      {
+        "floor": 1,
+        "hp": 68
+      },
+      {
+        "floor": 1,
+        "hp": 64
+      },
+      {
+        "floor": 1,
+        "hp": 53
+      },
+      {
+        "floor": 1,
+        "hp": 42
+      },
+      {
+        "floor": 1,
+        "hp": 31
+      },
+      {
+        "floor": 1,
+        "hp": 37
+      },
+      {
+        "floor": 2,
+        "hp": 31
+      },
+      {
+        "floor": 2,
+        "hp": 20
+      },
+      {
+        "floor": 2,
+        "hp": 7
+      },
+      {
+        "floor": 2,
+        "hp": 0
+      }
+    ],
+    "elo": 1037.5,
+    "elo_change": -15.2,
+    "tier_badge": "L1: Act I Competence"
+  },
+  {
+    "id": 16,
+    "timestamp": "2026-09-28T00:24:04.019380",
+    "agent_id": 3,
+    "character": "IRONCLAD",
+    "floor": 1,
+    "act": 1,
+    "hp_lost": 31,
+    "combats_won": 0,
+    "victory": 0,
+    "relics": [
+      "BURNING_BLOOD"
+    ],
+    "total_reward": -1.1000001430511475,
+    "ascension": 0,
+    "path": [],
+    "choices": [],
+    "cards": [],
+    "hp_history": [],
+    "elo": 1052.7,
+    "elo_change": -14.2,
+    "tier_badge": "L1: Act I Competence"
+  },
+  {
+    "id": 14,
+    "timestamp": "2026-09-23T20:08:08.155486",
+    "agent_id": 8,
+    "character": "IRONCLAD",
+    "floor": 2,
+    "act": 1,
+    "hp_lost": 80,
+    "combats_won": 0,
+    "victory": 0,
+    "relics": [
+      "BURNING_BLOOD"
+    ],
+    "total_reward": -17.0,
+    "ascension": 0,
+    "path": [],
+    "choices": [],
+    "cards": [],
+    "hp_history": [],
+    "elo": 1000.0,
+    "elo_change": 0.0,
+    "tier_badge": "L1: Act I Competence"
+  },
+  {
+    "id": 13,
+    "timestamp": "2026-09-23T20:07:44.805979",
+    "agent_id": 9,
+    "character": "IRONCLAD",
+    "floor": 2,
+    "act": 1,
+    "hp_lost": 80,
+    "combats_won": 0,
+    "victory": 0,
+    "relics": [
+      "BURNING_BLOOD"
+    ],
+    "total_reward": -17.0,
+    "ascension": 0,
+    "path": [],
+    "choices": [],
+    "cards": [],
+    "hp_history": [],
+    "elo": 1000.0,
+    "elo_change": 0.0,
+    "tier_badge": "L1: Act I Competence"
+  },
+  {
+    "id": 12,
+    "timestamp": "2026-09-23T20:07:02.242359",
+    "agent_id": 6,
+    "character": "IRONCLAD",
+    "floor": 2,
+    "act": 1,
+    "hp_lost": 82,
+    "combats_won": 0,
+    "victory": 0,
+    "relics": [
+      "BURNING_BLOOD"
+    ],
+    "total_reward": -17.19999885559082,
+    "ascension": 0,
+    "path": [],
+    "choices": [],
+    "cards": [],
+    "hp_history": [],
+    "elo": 1000.0,
+    "elo_change": 0.0,
+    "tier_badge": "L1: Act I Competence"
+  },
+  {
+    "id": 11,
+    "timestamp": "2026-09-23T18:22:21.573825",
+    "agent_id": 0,
+    "character": "IRONCLAD",
+    "floor": 1,
+    "act": 1,
+    "hp_lost": 61,
+    "combats_won": 0,
+    "victory": 0,
+    "relics": [
+      "BURNING_BLOOD"
+    ],
+    "total_reward": -16.100000381469727,
+    "ascension": 0,
+    "path": [],
+    "choices": [],
+    "cards": [],
+    "hp_history": [],
+    "elo": 1000.0,
+    "elo_change": 0.0,
+    "tier_badge": "L1: Act I Competence"
+  },
+  {
+    "id": 10,
+    "timestamp": "2026-09-23T18:18:16.802213",
+    "agent_id": 0,
+    "character": "IRONCLAD",
+    "floor": 3,
+    "act": 1,
+    "hp_lost": 89,
+    "combats_won": 0,
+    "victory": 0,
+    "relics": [
+      "BURNING_BLOOD"
+    ],
+    "total_reward": -13.600000381469727,
+    "ascension": 0,
+    "path": [],
+    "choices": [],
+    "cards": [],
+    "hp_history": [],
+    "elo": 1000.0,
+    "elo_change": 0.0,
+    "tier_badge": "L1: Act I Competence"
+  },
+  {
+    "id": 9,
+    "timestamp": "2026-09-23T18:02:48.133953",
+    "agent_id": 9,
+    "character": "IRONCLAD",
+    "floor": 2,
+    "act": 1,
+    "hp_lost": 71,
+    "combats_won": 0,
+    "victory": 0,
+    "relics": [
+      "BURNING_BLOOD"
+    ],
+    "total_reward": -16.100000381469727,
+    "ascension": 0,
+    "path": [],
+    "choices": [],
+    "cards": [],
+    "hp_history": [],
+    "elo": 1000.0,
+    "elo_change": 0.0,
+    "tier_badge": "L1: Act I Competence"
+  },
+  {
+    "id": 8,
+    "timestamp": "2026-09-23T18:02:36.922211",
+    "agent_id": 0,
+    "character": "IRONCLAD",
+    "floor": 2,
+    "act": 1,
+    "hp_lost": 74,
+    "combats_won": 0,
+    "victory": 0,
+    "relics": [
+      "BURNING_BLOOD"
+    ],
+    "total_reward": -16.399999618530273,
+    "ascension": 0,
+    "path": [],
+    "choices": [],
+    "cards": [],
+    "hp_history": [],
+    "elo": 1000.0,
+    "elo_change": 0.0,
+    "tier_badge": "L1: Act I Competence"
+  },
+  {
+    "id": 7,
+    "timestamp": "2026-09-23T18:01:43.346527",
+    "agent_id": 1,
+    "character": "IRONCLAD",
+    "floor": 1,
+    "act": 1,
+    "hp_lost": 69,
+    "combats_won": 0,
+    "victory": 0,
+    "relics": [
+      "BURNING_BLOOD"
+    ],
+    "total_reward": -16.899999618530273,
+    "ascension": 0,
+    "path": [],
+    "choices": [],
+    "cards": [],
+    "hp_history": [],
+    "elo": 1000.0,
+    "elo_change": 0.0,
+    "tier_badge": "L1: Act I Competence"
+  },
+  {
+    "id": 6,
+    "timestamp": "2026-09-23T17:56:14.651839",
+    "agent_id": 0,
+    "character": "IRONCLAD",
+    "floor": 1,
+    "act": 1,
+    "hp_lost": 145,
+    "combats_won": 0,
+    "victory": 0,
+    "relics": [
+      "BURNING_BLOOD"
+    ],
+    "total_reward": -33.29999923706055,
+    "ascension": 0,
+    "path": [],
+    "choices": [],
+    "cards": [],
+    "hp_history": [],
+    "elo": 1000.0,
+    "elo_change": 0.0,
+    "tier_badge": "L1: Act I Competence"
+  },
+  {
+    "id": 5,
+    "timestamp": "2026-09-23T17:55:28.328657",
+    "agent_id": 0,
+    "character": "IRONCLAD",
+    "floor": 1,
+    "act": 1,
+    "hp_lost": 73,
+    "combats_won": 0,
+    "victory": 0,
+    "relics": [
+      "BURNING_BLOOD"
+    ],
+    "total_reward": -17.30000114440918,
+    "ascension": 0,
+    "path": [],
+    "choices": [],
+    "cards": [],
+    "hp_history": [],
+    "elo": 1000.0,
+    "elo_change": 0.0,
+    "tier_badge": "L1: Act I Competence"
+  }
+]

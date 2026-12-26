@@ -1,0 +1,86 @@
+[
+  {
+    "step": 32,
+    "timestamp": "2026-09-23T18:16:36.104680",
+    "episode_return": -2.299999952316284,
+    "win_rate": 0.0,
+    "avg_floor": 1.0,
+    "hp_lost_avg": 23.0,
+    "policy_loss": -0.04905327130109072,
+    "value_loss": 0.1997610218822956,
+    "entropy": 1.4115034341812134,
+    "elo": 1000.0
+  },
+  {
+    "step": 64,
+    "timestamp": "2026-09-23T19:28:02.567242",
+    "episode_return": -5.75,
+    "win_rate": 0.0,
+    "avg_floor": 1.0,
+    "hp_lost_avg": 63.0,
+    "policy_loss": -0.03345687501132488,
+    "value_loss": 1.8733474910259247,
+    "entropy": 1.4792140126228333,
+    "elo": 1000.0
+  },
+  {
+    "step": 128,
+    "timestamp": "2026-12-26T13:43:56.453713",
+    "episode_return": 0.27250003814697266,
+    "win_rate": 0.0,
+    "avg_floor": 2.6666666666666665,
+    "hp_lost_avg": 22.0,
+    "policy_loss": -0.01685153180733323,
+    "value_loss": 3.020607352256775,
+    "entropy": 1.0487920492887497,
+    "elo": 869.6
+  },
+  {
+    "step": 256,
+    "timestamp": "2026-12-26T13:43:56.613887",
+    "episode_return": 4.840000152587891,
+    "win_rate": 0.0,
+    "avg_floor": 2.8,
+    "hp_lost_avg": 46.25,
+    "policy_loss": -0.016240107361227274,
+    "value_loss": 3.796648323535919,
+    "entropy": 0.987343393266201,
+    "elo": 873.0
+  },
+  {
+    "step": 1088,
+    "timestamp": "2026-09-28T01:09:23.936910",
+    "episode_return": -12.88749885559082,
+    "win_rate": 0.0,
+    "avg_floor": 2.2,
+    "hp_lost_avg": 75.0,
+    "policy_loss": -0.022220096841920167,
+    "value_loss": 0.930669954046607,
+    "entropy": 1.3566216435283422,
+    "elo": 880.8
+  },
+  {
+    "step": 1280,
+    "timestamp": "2026-09-28T00:13:17.711452",
+    "episode_return": 12.4,
+    "win_rate": 0.75,
+    "avg_floor": 14.2,
+    "hp_lost_avg": 38.0,
+    "policy_loss": 0.045,
+    "value_loss": 0.12,
+    "entropy": 2.8,
+    "elo": 1066.9
+  },
+  {
+    "step": 2112,
+    "timestamp": "2026-09-28T01:27:57.402031",
+    "episode_return": -18.71249771118164,
+    "win_rate": 0.0,
+    "avg_floor": 2.3461538461538463,
+    "hp_lost_avg": 125.0,
+    "policy_loss": -0.022035979956854135,
+    "value_loss": 1.0621810643933713,
+    "entropy": 1.3423013426363468,
+    "elo": 858.0
+  }
+]

@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# .NET / C# Build Artifacts
+**/bin/
+**/obj/
+*.dll
+*.pdb
+
+# Training Checkpoints & Runtime Data
+checkpoints/*.pt
+checkpoints/*.pth
+runs.db
+data/runs.db
+data/crashes/
+data/run_traces/
+*.log
+
+# Local Scratch & Reverse-Engineering Probes
+scratch/
+inspect_sts2/
+
+# Environment & OS
+.env
+.env.local
+.DS_Store
+Thumbs.db

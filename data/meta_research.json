@@ -1,0 +1,69 @@
+{
+  "updated_at": "2026-09-28T01:42:20.831332",
+  "status": "EXCELLENT",
+  "status_hebrew": "ביצועים יציבים והתקדמות מעולה",
+  "status_color": "#22c55e",
+  "health_score": 85,
+  "analysis_cycle": 194,
+  "agent_thought": "מחזור ניתוח #194: מדד מיומנות המודל עומד על 864.3 ELO. נרשמה תנודתיות מתונה של -135.7 ELO בעת בדיקת מסלולים שונים. שרידות ממוצעת: קומה 2.4 (40.5 נזק ממוצע לקומה). העיקרון המנחה: המודל מנווט באופן אוטונומי לחלוטין ללא תמריצים מלאכותיים – המטרה היא מקסימום שרידות, ניהול מושכל של כלכלת HP, והגעה עד לסיום הבוס הסופי במערכה 3. המלצת ליבה: הארכת אופק היוון (Discount Factor γ = 0.995).",
+  "metrics_summary": {
+    "total_episodes_analyzed": 61,
+    "current_elo": 864.3,
+    "elo_momentum": "-135.7 ELO",
+    "avg_floor_latest": 2.3,
+    "win_rate": "0.0%",
+    "policy_loss": -0.022,
+    "value_loss": 1.0622,
+    "entropy": 1.342,
+    "entropy_state": "בריא ומאוזן (Exploration/Exploitation תקין)"
+  },
+  "diagnostics": [
+    {
+      "category": "exploration",
+      "level": "healthy",
+      "title": "שיווי משקל חקר וניצול (Exploration / Exploitation Balance)",
+      "finding": "אנטרופיית המדיניות אופטימלית (1.34). המודל מאזן היטב בין ניצול מהלכים מוכחים לדגימת נתיבים חדשים במרחב המצבים."
+    },
+    {
+      "category": "hp_economy",
+      "level": "warning",
+      "title": "קצב שחיקת משאב חיים גבוה בפתיחה (High HP Burn Rate)",
+      "finding": "הסוכן שורף בממוצע 40.5 נקודות HP לקומה. הסוכן טרם גיבש מדיניות שמאזנת בין השקעת HP מוקדמת לשרידות לטווח ארוך."
+    },
+    {
+      "category": "value_network",
+      "level": "warning",
+      "title": "שגיאת חיזוי שווי מצב גבוהה (Critic Loss Variance)",
+      "finding": "שגיאת ה-Value Loss עומדת על 1.062. רשת הביקורת (Critic) מתקשה לחזות את תוצאת המשחק הסופית מתוך מצבי ביניים מורכבים."
+    },
+    {
+      "category": "pathing",
+      "level": "healthy",
+      "title": "ניווט מפה אוטונומי נקי (Pure Autonomous Pathing)",
+      "finding": "ללא הטיות תגמול מלאכותיות: המודל לומד לבחור בעצמו את המסלול האופטימלי (מנוחה, חנות, אירוע, קרב) על בסיס מצב ה-HP, איכות החפיסה וסיכויי ההצלחה."
+    }
+  ],
+  "recommendations": [
+    {
+      "priority": "HIGH",
+      "type": "value_horizon",
+      "action": "הארכת אופק היוון (Discount Factor γ = 0.995)",
+      "details": "הגדלת מקדם ההיוון מ-0.99 ל-0.995 מחזקת את הערכת השווי העתידי (Future Return) ומלמדת את הסוכן לנהל כלכלת HP זהירה שתאפשר הגעה עמוקה למפה.",
+      "estimated_impact": "חיזוק תכנון רב-שלבי לטווח ארוך"
+    },
+    {
+      "priority": "MEDIUM",
+      "type": "buffer_optimization",
+      "action": "הגדלת Rollout Horizon (Rollout Steps -> 256)",
+      "details": "הגדלת חלון ה-Rollout מ-128 ל-256 צעדים תספק אומדני GAE מיוצבים ותקטין את השונות בהערכת שווי מסלולי המפה השונים.",
+      "estimated_impact": "ייצוב גרדיאנטים ודיוק הערכת V(s)"
+    },
+    {
+      "priority": "LOW",
+      "type": "model_architecture",
+      "action": "שמירת משקולות לפי קומה ממוצעת שיא",
+      "details": "שמירת צ'קפוינט מודל המבוססת על שיא קומה ממוצעת (Mean Floor) וציון שרידות בריצות מלאות, למניעת רגרסיה בעדכונים רועשים.",
+      "estimated_impact": "שימור מדיניות המודל הטובה ביותר"
+    }
+  ]
+}

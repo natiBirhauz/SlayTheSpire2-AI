@@ -1,0 +1,10 @@
+{
+  "id": "RLAgentMod",
+  "name": "RL Agent Mod",
+  "author": "Antigravity",
+  "description": "Reinforcement Learning Agent socket interface for Slay the Spire 2",
+  "version": "1.0.0",
+  "has_pck": false,
+  "has_dll": true,
+  "affects_gameplay": false
+}

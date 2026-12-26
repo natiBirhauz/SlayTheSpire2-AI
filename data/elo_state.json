@@ -1,0 +1,12 @@
+{
+  "current_elo": 873.0,
+  "stage_id": "L0",
+  "title": "רמת בסיס (Exploration / Baseline Policy)",
+  "short_name": "שלב 0: בסיס התחלתי",
+  "badge": "L0: Baseline Policy",
+  "color": "#94a3b8",
+  "min_elo": 500,
+  "next_tier_elo": 900,
+  "description": "דגימת פעולות ראשונית, למידת מכניקות בסיסיות",
+  "updated_at": "2026-12-26T13:43:56.511042"
+}
