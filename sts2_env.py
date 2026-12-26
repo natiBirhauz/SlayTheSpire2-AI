@@ -17,7 +17,24 @@ if sys.platform == "win32":
         pass
 
 
-GAME_DIR = os.getenv("STS2_GAME_DIR", "")
+def _load_dotenv_game_dir() -> str:
+    env_val = os.getenv("STS2_GAME_DIR", "").strip()
+    if env_val:
+        return env_val
+    dotenv_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), ".env")
+    if os.path.exists(dotenv_path):
+        try:
+            with open(dotenv_path, "r", encoding="utf-8") as f:
+                for line in f:
+                    line = line.strip()
+                    if line.startswith("STS2_GAME_DIR="):
+                        return line.split("=", 1)[1].strip().strip('"').strip("'")
+        except Exception:
+            pass
+    return ""
+
+
+GAME_DIR = _load_dotenv_game_dir()
 GAME_EXE_PATH = os.path.join(GAME_DIR, "SlayTheSpire2.exe") if GAME_DIR else ""
 MOD_DLL_PATH = os.path.join(GAME_DIR, "mods", "RLAgentMod", "RLAgentMod.dll") if GAME_DIR else ""
 

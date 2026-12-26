@@ -1,5 +1,8 @@
 # Slay the Spire 2 AI — Neural Network RL Agent (Maskable PPO + C# Mod)
 
+![9 Parallel Slay the Spire 2 Instances Played Simultaneously by the PyTorch Neural Network](docs/multi-window-gameplay.png)
+*Live capture: 9 simultaneous Slay the Spire 2 instances tiled in a 3×3 grid, all actively playing combat turns in real time via our C# (.NET 9) mod & PyTorch Maskable PPO agent.*
+
 ## Project Goal
 The goal of this project is to **build and train a neural network from scratch that learns how to play *Slay the Spire 2*** on a specific pinned game build (Godot / .NET 9) — directly inside the real game engine across **4 to 14 parallel game windows**, with zero hand-coded combat heuristics.
 
